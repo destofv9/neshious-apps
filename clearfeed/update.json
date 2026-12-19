@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
+  "changelog": "ClearFeed 1.0.1: self-updating switched on — future updates arrive in-app with a prompt showing the new features. Plus a full error sweep with fixes (see features).",
+  "features": [
+    "Self-updating switched on via GitHub — future updates arrive in-app",
+    "Update prompt shows new & improved features",
+    "Error sweep: malformed DNS packets can no longer kill blocking, upstream replies are verified, blocked counter and ON/OFF state stay correct, layout scrolls on small screens"
+  ]
+}
