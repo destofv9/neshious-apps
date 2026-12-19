@@ -1,4 +1,15 @@
 {
-  "version": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
+  "changelog": "Now checks for updates on every launch and shows the new & improved features before installing, plus a full error-fix sweep.",
+  "features": [
+    "Checks for updates every time you open the app and shows what's new before you install",
+    "Update now downloads and installs in-app; tap Later and it reminds you next launch",
+    "Better language detection: short greetings like niaje and hola now reply in the right language",
+    "Smarter chat reading: WhatsApp export timestamps and multi-line messages handled",
+    "Fixes: OCR timeouts and oversized screenshots, corrupted saved data, false intent matches, back button closes the update prompt"
+  ],
+  "version": "1.0.2",
   "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk"
 }
