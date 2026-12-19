@@ -1,6 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
+  "versionCode": 4,
+  "versionName": "1.1.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk",
-  "changelog": "Self-update switched on via GitHub. Facebook/Instagram Reel links, YouTube videos and Shorts, plus error fixes."
+  "changelog": "Now checks for updates on every launch and shows the new & improved features before installing, plus a full error-fix sweep for more reliable downloads.",
+  "features": [
+    "Checks for updates every time you open the app and shows what's new before you install",
+    "Tap Later and it reminds you next launch - never miss an update",
+    "More reliable downloads: follows tricky redirects, detects incomplete downloads and cleans up partial files",
+    "Smarter quality pick: the starred option always has sound when one exists",
+    "Fixes: lookalike links, titles with apostrophes, double-tap downloads, storage permission resume, small-screen layout"
+  ]
 }
