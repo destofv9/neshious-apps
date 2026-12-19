@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk",
+  "changelog": "Self-updating switched on, plus a full error sweep: per-IP PIN lockout, session/socket cleanup, IP paste cleanup, viewer reconnect and screenshot fixes.",
+  "features": [
+    "Self-updating switched on via GitHub — future updates arrive in-app",
+    "Update prompt shows new & improved features",
+    "Full error sweep: per-IP PIN lockout so an attacker can't lock you out, cleaner session/socket shutdown, pasted IP:port links now work, viewer reconnect/quality/screenshot fixes"
+  ]
+}
