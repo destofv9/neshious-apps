@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk",
+  "changelog": "Self-updating switched on, plus a full error sweep: incremental-backup manifest fixes, partial-file cleanup, restore preview accuracy, wrong-password retry and partial-permission scanning.",
+  "features": [
+    "Self-updating switched on via GitHub — future updates arrive in-app",
+    "Update prompt shows new & improved features",
+    "Full error sweep: incremental backups fixed (manifest only lists stored files, saved after delivery), no partial files left behind, accurate restore preview, wrong-password retry, partial-permission scanning"
+  ]
+}
