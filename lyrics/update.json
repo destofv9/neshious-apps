@@ -1,0 +1,14 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
+  "changelog": "First release of Neshious Lyrics.",
+  "features": [
+    "Search songs by title, artist or lyrics words",
+    "Karaoke synced lyrics that follow the preview",
+    "Kenya + Global top charts and latest releases",
+    "All genres: Afrobeats, Bongo, Gengetone, Amapiano and more",
+    "Favorites, offline saved lyrics, saved preview clips",
+    "Recommendations: You may also like"
+  ]
+}
