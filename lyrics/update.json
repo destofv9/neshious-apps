@@ -1,13 +1,14 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "Songs now always try to play online on Wi-Fi/mobile data — no more false offline error.",
+  "changelog": "Fixed song playback: catalog, charts, artwork and preview clips now load properly online.",
   "features": [
-    "FIXED: Songs play online when Wi-Fi or mobile data is connected — removed the false 'can't play offline' block",
-    "NEW: Playback auto-retries once if the stream hiccups, then offers a Retry button",
-    "Search, charts, genres, free songs and downloads also always try online first",
-    "Connection banner is only a heads-up now and clears itself once anything loads",
-    "Play or download — your choice on every song (▶ Play and ⬇ Download side by side)"
+    "FIXED: ▶ Play works — preview clips load online on Wi-Fi/mobile data (catalog connection repaired)",
+    "FIXED: Search shows songs with artwork and playable previews, not lyrics-only rows",
+    "NEW: Smarter audio finder — tries your region and the US catalog, matches the exact song/artist",
+    "NEW: Found previews are remembered, so replaying a song starts instantly",
+    "Clearer errors: 'no preview exists for this song' is now separate from a network failure, and Retry re-searches",
+    "Play or download — your choice on every song"
   ],
-  "versionCode": 5,
-  "versionName": "1.0.4"
+  "versionCode": 6,
+  "versionName": "1.0.5"
 }
