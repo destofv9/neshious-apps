@@ -1,14 +1,14 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "Fixed song playback: catalog, charts, artwork and preview clips now load properly online.",
+  "changelog": "NEW My Music: import your own MP3s and play them in full, offline, with karaoke lyrics.",
   "features": [
-    "FIXED: ▶ Play works — preview clips load online on Wi-Fi/mobile data (catalog connection repaired)",
-    "FIXED: Search shows songs with artwork and playable previews, not lyrics-only rows",
-    "NEW: Smarter audio finder — tries your region and the US catalog, matches the exact song/artist",
-    "NEW: Found previews are remembered, so replaying a song starts instantly",
-    "Clearer errors: 'no preview exists for this song' is now separate from a network failure, and Retry re-searches",
+    "NEW: 📁 My Music — import your own MP3/audio files, play the FULL song offline",
+    "NEW: Lyrics found automatically for imported songs, karaoke lines follow playback",
+    "NEW: Pick a matching .lrc lyrics file, or paste lyrics yourself",
+    "NEW: Edit imported song title/artist, delete songs, duplicates skipped",
+    "Imported songs work with Play All, shuffle, queue and the mini-player",
     "Play or download — your choice on every song"
   ],
-  "versionCode": 6,
-  "versionName": "1.0.5"
+  "versionCode": 7,
+  "versionName": "1.0.6"
 }
