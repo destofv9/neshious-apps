@@ -1,14 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "Download songs and play them with lyrics offline.",
+  "changelog": "Play or download — your choice on every song, with big Play buttons everywhere.",
   "features": [
-    "NEW: ⬇ Download button on every song — one tap, with progress %, queue and cancel",
-    "NEW: 🆓 Free full songs tab — full tracks artists made downloadable, saved to Music/NeshiousLyrics",
-    "NEW: Downloads play offline with lyrics attached (karaoke lines, tap a line to jump)",
-    "NEW: Downloads library with file sizes, total storage used and offline badge",
-    "Free full songs also appear in Home and search results",
-    "Lyrics matching prefers the exact song title so downloads attach the right lyrics"
-  ]
+    "NEW: Play or download — your choice on every song (▶ Play and ⬇ Download side by side on every row)",
+    "NEW: Big ▶ Play Song and ⬇ Download buttons side by side on the lyrics page",
+    "NEW: ▶ Play All and 🔀 Shuffle on charts, genres, favorites, free songs and downloads",
+    "Playing song is highlighted with an equalizer animation; its button toggles ⏸ Pause / ▶ Resume",
+    "After a download finishes, tap ▶ Play now to listen offline immediately",
+    "Mini-player: tap the song title to open lyrics, 🔀 shuffle toggle in the player"
+  ],
+  "versionCode": 4,
+  "versionName": "1.0.3"
 }
