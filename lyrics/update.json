@@ -1,14 +1,13 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "Play or download — your choice on every song, with big Play buttons everywhere.",
+  "changelog": "Songs now always try to play online on Wi-Fi/mobile data — no more false offline error.",
   "features": [
-    "NEW: Play or download — your choice on every song (▶ Play and ⬇ Download side by side on every row)",
-    "NEW: Big ▶ Play Song and ⬇ Download buttons side by side on the lyrics page",
-    "NEW: ▶ Play All and 🔀 Shuffle on charts, genres, favorites, free songs and downloads",
-    "Playing song is highlighted with an equalizer animation; its button toggles ⏸ Pause / ▶ Resume",
-    "After a download finishes, tap ▶ Play now to listen offline immediately",
-    "Mini-player: tap the song title to open lyrics, 🔀 shuffle toggle in the player"
+    "FIXED: Songs play online when Wi-Fi or mobile data is connected — removed the false 'can't play offline' block",
+    "NEW: Playback auto-retries once if the stream hiccups, then offers a Retry button",
+    "Search, charts, genres, free songs and downloads also always try online first",
+    "Connection banner is only a heads-up now and clears itself once anything loads",
+    "Play or download — your choice on every song (▶ Play and ⬇ Download side by side)"
   ],
-  "versionCode": 4,
-  "versionName": "1.0.3"
+  "versionCode": 5,
+  "versionName": "1.0.4"
 }
