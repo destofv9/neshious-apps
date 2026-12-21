@@ -1,15 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "changelog": "Now checks for updates on every launch and shows the new & improved features before installing, plus a full error-fix sweep.",
+  "changelog": "Reply Wingman 1.0.3: your draft now survives rotation and restart, screenshot reading is more reliable, and updates are safer.",
   "features": [
-    "Checks for updates every time you open the app and shows what's new before you install",
-    "Update now downloads and installs in-app; tap Later and it reminds you next launch",
-    "Better language detection: short greetings like niaje and hola now reply in the right language",
-    "Smarter chat reading: WhatsApp export timestamps and multi-line messages handled",
-    "Fixes: OCR timeouts and oversized screenshots, corrupted saved data, false intent matches, back button closes the update prompt"
+    "NEW: Your pasted conversation, vibe and last-message choice are remembered if the app rotates or restarts — no more losing your draft",
+    "Fix: picking a second screenshot while the first is still being read no longer overwrites your text with the old result",
+    "Safer updates: only installs update APKs from your own GitHub repo, and oversized downloads are stopped",
+    "Checks for updates on every launch and shows what's new before you install"
   ],
-  "version": "1.0.2",
+  "version": "1.0.3",
   "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk"
 }
