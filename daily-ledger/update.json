@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
+  "changelog": "Daily Ledger 1.0.0: calculator, converter and notes with a private app list.",
+  "features": ["Working calculator with history", "Unit converter and quick notes", "PIN-protected saved apps list", "Launch saved apps and open app settings", "Change disguise name and icon", "Auto-lock, panic shake and attempt log"]
+}
