@@ -1,11 +1,1 @@
-{
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
-  "changelog": "Daily Ledger 1.0.5: improved saved-apps management and status guidance.",
-  "features": [
-    "Clearer saved-app status",
-    "Step-by-step settings guidance for saved apps",
-    "Privacy polish"
-  ]
-}
+{"apkUrl":"https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk","changelog":"Daily Ledger 1.0.6: bug fixes and polish across calculator, converter, notes and saved apps.","features":["Calculator fixes: brackets, decimals and large results","Converter: inch and ounce added, clearer messages","Back button, auto-lock and disguise fixes","Saved-apps list reliability fixes"],"versionCode":7,"versionName":"1.0.6"}
