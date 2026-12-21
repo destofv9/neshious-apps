@@ -12,7 +12,7 @@ function getJsonOnce(url, redirects) {
           if ((redirects || 0) >= 3) return resolve(null)
           let next
           try { next = new URL(res.headers.location, url) } catch { return resolve(null) }
-          if (next.protocol !== 'https:' || !/(^|\.)espn\.com$/.test(next.hostname)) return resolve(null)
+          if (next.protocol !== 'https:' || !/(^|\.)(espn\.com|thesportsdb\.com)$/.test(next.hostname)) return resolve(null)
           return resolve(getJsonOnce(next.toString(), (redirects || 0) + 1))
         }
         if (res.statusCode !== 200) { res.resume(); return resolve(null) }
@@ -38,14 +38,14 @@ async function getJson(url) {
 }
 
 const LEAGUES = {
-  epl: ['eng.1', 'Premier League'],
-  laliga: ['esp.1', 'La Liga'],
-  ucl: ['uefa.champions', 'Champions League'],
-  seriea: ['ita.1', 'Serie A'],
-  bundesliga: ['ger.1', 'Bundesliga'],
-  ligue1: ['fra.1', 'Ligue 1'],
-  eredivisie: ['ned.1', 'Eredivisie'],
-  portugal: ['por.1', 'Primeira Liga'],
+  epl: ['eng.1', 'Premier League', 4328],
+  laliga: ['esp.1', 'La Liga', 4335],
+  ucl: ['uefa.champions', 'Champions League', 4480],
+  seriea: ['ita.1', 'Serie A', 4332],
+  bundesliga: ['ger.1', 'Bundesliga', 4331],
+  ligue1: ['fra.1', 'Ligue 1', 4334],
+  eredivisie: ['ned.1', 'Eredivisie', 4337],
+  portugal: ['por.1', 'Primeira Liga', 4344],
 }
 const ALIASES = { premierleague: 'epl', england: 'epl', spain: 'laliga', italy: 'seriea', germany: 'bundesliga', france: 'ligue1', championsleague: 'ucl', champions: 'ucl', holland: 'eredivisie', netherlands: 'eredivisie' }
 const USAGE = '⚽ Usage:\n*.football epl* — live, results & next fixtures\n*.football epl results* — recent results\n*.football epl fixtures* — upcoming matches\n*.football epl table* — league table\nLeagues: epl, laliga, ucl, seriea, bundesliga, ligue1, eredivisie, portugal'
@@ -133,7 +133,7 @@ async function table(league) {
     child = data && (data.children || []).find((c) => c.standings && (c.standings.entries || []).length)
   }
   const entries = child ? child.standings.entries : []
-  if (!entries.length) return `⚽ ${league[1]} table unavailable right now. Try again.`
+  if (!entries.length) return tableFallback(league)
   const stat = (e, n) => { const s = (e.stats || []).find((x) => x.name === n); return s ? s.displayValue : '-' }
   let text = `🏆 *${league[1]} table*\n_Pos Team P W-D-L GD Pts_`
   let lastZone = ''
@@ -145,6 +145,30 @@ async function table(league) {
     text += `\n${stat(e, 'rank') === '-' ? i + 1 : stat(e, 'rank')}. ${team} ${stat(e, 'gamesPlayed')} ${stat(e, 'wins')}-${stat(e, 'ties')}-${stat(e, 'losses')} ${stat(e, 'pointDifferential')} *${stat(e, 'points')}*`
   })
   return capText(text)
+}
+
+// TheSportsDB fallback (free test key) when ESPN standings is blocked from
+// the host. Note: test key returns top 5 rows only — still beats unavailable.
+async function tableFallback(league) {
+  if (!league[2]) return `⚽ ${league[1]} table unavailable right now. Try again.`
+  const now = new Date()
+  const startYear = now.getUTCMonth() >= 6 ? now.getUTCFullYear() : now.getUTCFullYear() - 1
+  for (const y of [startYear, startYear - 1]) {
+    const data = await getJson(`https://www.thesportsdb.com/api/v1/json/123/lookuptable.php?l=${league[2]}&s=${y}-${y + 1}`)
+    const rows = (data && data.table) || []
+    if (!rows.length) continue
+    let text = `🏆 *${league[1]} table*${rows.length <= 5 ? ' _(top 5)_' : ''}\n_Pos Team P W-D-L GD Pts_`
+    let lastZone = ''
+    rows.forEach((r, i) => {
+      const zone = r.strDescription || ''
+      if (zone && zone !== lastZone && i > 0) text += `\n_— ${zone} below —_`
+      if (zone) lastZone = zone
+      const gd = Number(r.intGoalDifference)
+      text += `\n${r.intRank || i + 1}. ${r.strTeam || '?'} ${r.intPlayed ?? '-'} ${r.intWin ?? '-'}-${r.intDraw ?? '-'}-${r.intLoss ?? '-'} ${Number.isFinite(gd) && gd > 0 ? '+' + gd : r.intGoalDifference ?? '-'} *${r.intPoints ?? '-'}*`
+    })
+    return capText(text)
+  }
+  return `⚽ ${league[1]} table unavailable right now. Try again.`
 }
 
 function parse(match, forceMode) {
