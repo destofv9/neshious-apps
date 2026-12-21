@@ -2,16 +2,39 @@
 const { bot } = require('../lib/')
 const https = require('https')
 
-function getJson(url) {
+function getJsonOnce(url, redirects) {
   return new Promise((resolve) => {
-    const req = https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36', Accept: 'application/json' } }, (res) => {
-      let data = ''
-      res.on('data', (c) => { if (data.length < 4000000) data += c })
-      res.on('end', () => { try { resolve(JSON.parse(data)) } catch { resolve(null) } })
-    })
+    let req
+    try {
+      req = https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36', Accept: 'application/json', 'Accept-Encoding': 'identity' } }, (res) => {
+        if ([301, 302, 303, 307, 308].includes(res.statusCode) && res.headers.location) {
+          res.resume()
+          if ((redirects || 0) >= 3) return resolve(null)
+          let next
+          try { next = new URL(res.headers.location, url) } catch { return resolve(null) }
+          if (next.protocol !== 'https:' || !/(^|\.)espn\.com$/.test(next.hostname)) return resolve(null)
+          return resolve(getJsonOnce(next.toString(), (redirects || 0) + 1))
+        }
+        if (res.statusCode !== 200) { res.resume(); return resolve(null) }
+        let data = ''
+        res.on('data', (c) => { if (data.length < 4000000) data += c })
+        res.on('end', () => { try { resolve(JSON.parse(data)) } catch { resolve(null) } })
+        res.on('error', () => resolve(null))
+      })
+    } catch { return resolve(null) }
     req.setTimeout(15000, () => { req.destroy(); resolve(null) })
     req.on('error', () => resolve(null))
   })
+}
+
+// ESPN occasionally drops/blocks a single request from hosted IPs; retry.
+async function getJson(url) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const data = await getJsonOnce(url, 0)
+    if (data) return data
+    if (attempt < 2) await new Promise((r) => setTimeout(r, 600 * (attempt + 1)))
+  }
+  return null
 }
 
 const LEAGUES = {
@@ -103,8 +126,12 @@ async function fixtures(league) {
 }
 
 async function table(league) {
-  const data = await getJson(`https://site.api.espn.com/apis/v2/sports/soccer/${league[0]}/standings`)
-  const child = data && (data.children || []).find((c) => c.standings && (c.standings.entries || []).length)
+  let data = await getJson(`https://site.api.espn.com/apis/v2/sports/soccer/${league[0]}/standings`)
+  let child = data && (data.children || []).find((c) => c.standings && (c.standings.entries || []).length)
+  if (!child) {
+    data = await getJson(`https://site.web.api.espn.com/apis/v2/sports/soccer/${league[0]}/standings?region=us&lang=en&contentorigin=espn`)
+    child = data && (data.children || []).find((c) => c.standings && (c.standings.entries || []).length)
+  }
   const entries = child ? child.standings.entries : []
   if (!entries.length) return `⚽ ${league[1]} table unavailable right now. Try again.`
   const stat = (e, n) => { const s = (e.stats || []).find((x) => x.name === n); return s ? s.displayValue : '-' }
