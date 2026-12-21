@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
-  "changelog": "Daily Ledger 1.0.3: code entry fix \u2014 type your code then =, first time type it twice.",
+  "changelog": "Daily Ledger 1.0.4: cleaner calculator screen and privacy polish.",
   "features": [
-    "Code entry fix: first-time setup now works (type code, =, same code, =)",
-    "Clearer prompts and entry hint in Notes",
-    "Typing a new number after a result starts fresh"
+    "Calculator history removed from the screen",
+    "Old saved calculations cleared automatically",
+    "Cleaner, more private calculator screen"
   ]
 }
