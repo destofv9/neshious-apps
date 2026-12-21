@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
-  "changelog": "Daily Ledger 1.0.4: cleaner calculator screen and privacy polish.",
+  "changelog": "Daily Ledger 1.0.5: improved saved-apps management and status guidance.",
   "features": [
-    "Calculator history removed from the screen",
-    "Old saved calculations cleared automatically",
-    "Cleaner, more private calculator screen"
+    "Clearer saved-app status",
+    "Step-by-step settings guidance for saved apps",
+    "Privacy polish"
   ]
 }
