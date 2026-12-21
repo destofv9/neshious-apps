@@ -1,11 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/hub/neshious-hub.apk",
-  "changelog": "Neshious Hub 1.0.1: self-updating switched on — future updates arrive in-app with a prompt showing the new features. Plus a full error sweep with fixes (see features).",
+  "changelog": "Neshious Hub 1.0.2: odds math fixed for very small epic rates, with clearer big numbers.",
   "features": [
-    "Self-updating switched on via GitHub — future updates arrive in-app",
-    "Update prompt shows new & improved features",
-    "Error sweep: odds math can no longer break on zero/negative/over-100% inputs, planner inputs are remembered, Back returns Home, labels/accessibility improved"
+    "Fix: a very small epic chance no longer shows '-Infinity' spins needed for 90% — the number is now calculated correctly and capped sensibly",
+    "Improved: tiny epic chances are calculated accurately instead of rounding to zero",
+    "Improved: big spin/coin numbers now show with commas so they are easy to read",
+    "Checks for updates on every launch and shows what's new before you install"
   ]
 }
