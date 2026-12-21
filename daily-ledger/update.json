@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
-  "changelog": "Daily Ledger 1.0.1: update reminders and reliability improvements.",
-  "features": ["Update check on every launch with Update now / Later reminder", "Manual Check for updates in Notes", "Safer in-app update download and install", "Calculator, converter and notes reliability fixes"]
+  "changelog": "Daily Ledger 1.0.2: new icon and polish.",
+  "features": ["New icon and polish", "Calculator, converter and notes reliability fixes"]
 }
