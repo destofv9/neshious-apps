@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
-  "changelog": "ClearFeed is now AdShield 1.0.3: new name and shield icon, same ad blocking. Your settings and blocked count carry over.",
+  "changelog": "AdShield 1.0.4: updates now happen fully inside AdShield — tap Update now and it downloads with a progress bar and installs in place. No browser, nothing to paste. Your settings and blocked count carry over.",
   "features": [
-    "New name: ClearFeed is now AdShield — look for the teal shield icon on your home screen",
-    "New icon: shield with a no-ads badge, easy to spot in your app list",
-    "Same protection: DNS ad/tracker blocking in apps and browsers, free forever, no account",
-    "Nothing to redo: your ON/OFF state and blocked-lookups count are kept after updating"
+    "NEW: updates download and install inside AdShield with a progress bar — no browser, no pasting anything",
+    "If Android asks you to allow installs, AdShield continues the update by itself when you come back",
+    "Every update is checked before installing so only a genuine newer AdShield can replace this one",
+    "Same protection: DNS ad/tracker blocking in apps and browsers, free forever, no account"
   ]
 }
