@@ -1,14 +1,14 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "changelog": "Reply Wingman 1.0.3: your draft now survives rotation and restart, screenshot reading is more reliable, and updates are safer.",
+  "changelog": "Wingman 1.0.4: Reply Wingman is now just Wingman, with a fresh new icon. Same app, same saved replies and history — nothing is lost.",
   "features": [
-    "NEW: Your pasted conversation, vibe and last-message choice are remembered if the app rotates or restarts — no more losing your draft",
-    "Fix: picking a second screenshot while the first is still being read no longer overwrites your text with the old result",
-    "Safer updates: only installs update APKs from your own GitHub repo, and oversized downloads are stopped",
+    "NEW NAME: Reply Wingman is now Wingman — shorter, cleaner, same app",
+    "NEW ICON: a pink chat bubble with a heart, so it's easy to spot on your home screen",
+    "Your saved replies, history and draft are kept — this updates in place, nothing is lost",
     "Checks for updates on every launch and shows what's new before you install"
   ],
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk"
 }
