@@ -1,13 +1,13 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "NEW NAME: LyricPlay — fresh name and icon, same songs, downloads, favorites and My Music. Nothing lost.",
+  "changelog": "Updates now happen fully inside LyricPlay — no links, no browser, nothing to paste.",
   "features": [
-    "NEW: 🎵 LyricPlay — new name and new music-note icon",
-    "Same app underneath: favorites, downloads, My Music imports and settings all stay",
-    "📁 My Music — import your own MP3s, play the FULL song offline with karaoke lyrics",
-    "▶ Play or ⬇ Download — your choice on every song",
-    "Search by title, artist or lyrics words, charts, genres and 🆓 free full songs"
+    "Update inside the app: tap Update now and LyricPlay downloads + installs itself",
+    "See the download progress % while the update downloads",
+    "Safer updates: LyricPlay checks the update is really LyricPlay, the right version and signed with the same key before installing",
+    "If Android asks permission to install, allow it and come back — the update continues by itself",
+    "Your songs, favorites, downloads and My Music stay — and online Play keeps working as before"
   ],
-  "versionCode": 8,
-  "versionName": "1.0.7"
+  "versionCode": 9,
+  "versionName": "1.0.8"
 }
