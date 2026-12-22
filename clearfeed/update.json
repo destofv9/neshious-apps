@@ -1,14 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
-  "changelog": "ClearFeed 1.0.2: faster DNS blocking and reliability fixes.",
+  "changelog": "ClearFeed is now AdShield 1.0.3: new name and shield icon, same ad blocking. Your settings and blocked count carry over.",
   "features": [
-    "Faster: DNS lookups now run in parallel — one slow lookup no longer stalls all the others",
-    "Fix: if the blocking tunnel ever dies, the app now shows OFF honestly and Turn ON revives it (no more silent DNS blackhole)",
-    "Fix: Always-on VPN enabled in Android Settings now starts blocking correctly",
-    "Improved: blocked HTTPS/SVCB lookups get a clean answer so apps fall back properly; large DNS answers are no longer truncated",
-    "Fix: ON/OFF status and the permission-denied message now display correctly",
-    "Update prompt: tapping Later now reliably reminds you next launch, and double update downloads are prevented"
+    "New name: ClearFeed is now AdShield — look for the teal shield icon on your home screen",
+    "New icon: shield with a no-ads badge, easy to spot in your app list",
+    "Same protection: DNS ad/tracker blocking in apps and browsers, free forever, no account",
+    "Nothing to redo: your ON/OFF state and blocked-lookups count are kept after updating"
   ]
 }
