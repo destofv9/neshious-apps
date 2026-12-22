@@ -1,11 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk",
-  "changelog": "Self-updating switched on, plus a full error sweep: per-IP PIN lockout, session/socket cleanup, IP paste cleanup, viewer reconnect and screenshot fixes.",
+  "changelog": "This app is now MirrorLink: new name and a new two-phones mirroring icon everywhere — home screen, in the app and in the sharing notification. Installs over the old app and keeps your settings.",
   "features": [
-    "Self-updating switched on via GitHub — future updates arrive in-app",
-    "Update prompt shows new & improved features",
-    "Full error sweep: per-IP PIN lockout so an attacker can't lock you out, cleaner session/socket shutdown, pasted IP:port links now work, viewer reconnect/quality/screenshot fixes"
+    "New name: MirrorLink — same app, settings kept",
+    "New icon: two phones mirroring each other",
+    "MirrorLink name in the app, sharing notification, Accessibility and browser viewer; screenshots now save to Pictures/MirrorLink"
   ]
 }
