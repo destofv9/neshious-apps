@@ -1,14 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "changelog": "Wingman 1.0.4: Reply Wingman is now just Wingman, with a fresh new icon. Same app, same saved replies and history — nothing is lost.",
+  "changelog": "Wingman 1.0.5: updates now happen fully inside Wingman — tap Update now and it downloads with a progress bar and installs in place. No browser, nothing to paste.",
   "features": [
-    "NEW NAME: Reply Wingman is now Wingman — shorter, cleaner, same app",
-    "NEW ICON: a pink chat bubble with a heart, so it's easy to spot on your home screen",
-    "Your saved replies, history and draft are kept — this updates in place, nothing is lost",
-    "Checks for updates on every launch and shows what's new before you install"
+    "NEW: updates download and install inside Wingman with a progress bar — no browser, no pasting anything",
+    "If Android asks you to allow installs, Wingman continues the update by itself when you come back",
+    "Every update is checked before installing so only a genuine newer Wingman can replace this one",
+    "Your saved replies, history and draft are kept — this updates in place, nothing is lost"
   ],
-  "version": "1.0.4",
+  "version": "1.0.5",
   "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk"
 }
