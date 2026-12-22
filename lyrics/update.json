@@ -1,14 +1,13 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "NEW My Music: import your own MP3s and play them in full, offline, with karaoke lyrics.",
+  "changelog": "NEW NAME: LyricPlay — fresh name and icon, same songs, downloads, favorites and My Music. Nothing lost.",
   "features": [
-    "NEW: 📁 My Music — import your own MP3/audio files, play the FULL song offline",
-    "NEW: Lyrics found automatically for imported songs, karaoke lines follow playback",
-    "NEW: Pick a matching .lrc lyrics file, or paste lyrics yourself",
-    "NEW: Edit imported song title/artist, delete songs, duplicates skipped",
-    "Imported songs work with Play All, shuffle, queue and the mini-player",
-    "Play or download — your choice on every song"
+    "NEW: 🎵 LyricPlay — new name and new music-note icon",
+    "Same app underneath: favorites, downloads, My Music imports and settings all stay",
+    "📁 My Music — import your own MP3s, play the FULL song offline with karaoke lyrics",
+    "▶ Play or ⬇ Download — your choice on every song",
+    "Search by title, artist or lyrics words, charts, genres and 🆓 free full songs"
   ],
-  "versionCode": 7,
-  "versionName": "1.0.6"
+  "versionCode": 8,
+  "versionName": "1.0.7"
 }
