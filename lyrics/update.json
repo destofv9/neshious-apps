@@ -1,13 +1,14 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "Updates now happen fully inside LyricPlay — no links, no browser, nothing to paste.",
+  "changelog": "Unavailable songs now get help: badge, alternatives, manual add, MP3 import and a saved unavailable list.",
   "features": [
-    "Update inside the app: tap Update now and LyricPlay downloads + installs itself",
-    "See the download progress % while the update downloads",
-    "Safer updates: LyricPlay checks the update is really LyricPlay, the right version and signed with the same key before installing",
-    "If Android asks permission to install, allow it and come back — the update continues by itself",
-    "Your songs, favorites, downloads and My Music stay — and online Play keeps working as before"
+    "\u26a0\ufe0f Unavailable badge when audio/preview or lyrics are missing",
+    "\ud83d\udd0e Find alternatives: broader spelling/artist searches across iTunes, LRCLIB and Audius",
+    "\u270e Add unavailable songs manually with pasted lyrics, saved in My Music",
+    "\ud83d\udcc1 Import your own MP3 for an unavailable song and play it in full with lyrics",
+    "\u23f3 Unavailable/requested list saved in My Music until resolved",
+    "Online Play, previews, free full songs and downloads keep working as before"
   ],
-  "versionCode": 9,
-  "versionName": "1.0.8"
+  "versionCode": 10,
+  "versionName": "1.0.9"
 }
