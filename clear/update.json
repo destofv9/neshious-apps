@@ -1,11 +1,14 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk",
-  "changelog": "Neshious Clear 1.0.1: self-updating switched on — future updates arrive in-app with a prompt showing the new features. Plus a full error sweep with fixes (see features).",
+  "changelog": "Neshious Clear 1.0.2: safer junk scanner and a fixed app-cache button.",
   "features": [
-    "Self-updating switched on via GitHub — future updates arrive in-app",
-    "Update prompt shows new & improved features",
-    "Error sweep: no more double-scan/double-delete races, crash-proof store/settings links, safer junk detection for edge-case files"
+    "Fix: 'Ask Android to clear app caches' now works properly on Android 11+ and tells you if it did not complete",
+    "Safer: only truly empty folders are suggested — folders the scan could not fully read are never pre-ticked",
+    "Safer: more personal file types (csv, svg, webm, flac, epub, zip and more) are never pre-ticked as duplicates, and the oldest copy is always the one kept",
+    "Faster: huge scan results no longer freeze the app — biggest 500 items shown first",
+    "Fix: double-tapping Delete no longer stacks dialogs; scanning and deleting no longer clash",
+    "Update prompt: tapping Later now reliably reminds you next launch, and double update downloads are prevented"
   ]
 }
