@@ -1,11 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk",
-  "changelog": "This app is now MirrorLink: new name and a new two-phones mirroring icon everywhere — home screen, in the app and in the sharing notification. Installs over the old app and keeps your settings.",
+  "changelog": "MirrorLink now updates itself inside the app: tap Update now and it downloads with progress and installs right here — no browser, no links to open or paste. The update is checked (same app, exact new version, same signature) before installing, and if Android asks you to allow installs, it continues by itself when you come back.",
   "features": [
-    "New name: MirrorLink — same app, settings kept",
-    "New icon: two phones mirroring each other",
-    "MirrorLink name in the app, sharing notification, Accessibility and browser viewer; screenshots now save to Pictures/MirrorLink"
+    "Updates download and install inside the app with a progress bar — no browser or links",
+    "Update verified before installing: same app, exact new version, same signature",
+    "Allow-installs step now continues automatically when you return to the app",
+    "Settings and data kept — installs over the old version"
   ]
 }
