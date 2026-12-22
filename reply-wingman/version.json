@@ -1,14 +1,16 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "changelog": "Wingman 1.0.5: updates now happen fully inside Wingman — tap Update now and it downloads with a progress bar and installs in place. No browser, nothing to paste.",
+  "changelog": "Wingman 1.0.6: now 10 reply options every time, written how people text now — natural Gen Z and Sheng style, short to proper lengths, in your chosen vibe.",
   "features": [
-    "NEW: updates download and install inside Wingman with a progress bar — no browser, no pasting anything",
-    "If Android asks you to allow installs, Wingman continues the update by itself when you come back",
-    "Every update is checked before installing so only a genuine newer Wingman can replace this one",
+    "NEW: 10 reply slots per generation (was 5) — scroll the grid and pick your favourite",
+    "NEW: now-generation replies — natural Gen Z / Sheng code-switching (ngl, say less, lowkey), emojis sparingly, no cringe",
+    "NEW: varied lengths and styles, labelled Short & sweet / Now generation / Proper reply / Keeps it going",
+    "NEW: context-aware slot that answers what they actually mentioned — food, football, work, music and more",
+    "Copy or ☆ Save on every one of the 10 replies; Shuffle 10 more for a fresh set",
     "Your saved replies, history and draft are kept — this updates in place, nothing is lost"
   ],
-  "version": "1.0.5",
-  "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk"
+  "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
+  "version": "1.0.6",
+  "versionCode": 7,
+  "versionName": "1.0.6"
 }
