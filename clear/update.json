@@ -1,14 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk",
-  "changelog": "Neshious Clear 1.0.2: safer junk scanner and a fixed app-cache button.",
+  "changelog": "CleanSweep 1.0.3: Neshious Clear has a new name and a new broom-and-sparkle icon. Same app — it installs over the old one and keeps your data, no uninstall needed.",
   "features": [
-    "Fix: 'Ask Android to clear app caches' now works properly on Android 11+ and tells you if it did not complete",
-    "Safer: only truly empty folders are suggested — folders the scan could not fully read are never pre-ticked",
-    "Safer: more personal file types (csv, svg, webm, flac, epub, zip and more) are never pre-ticked as duplicates, and the oldest copy is always the one kept",
-    "Faster: huge scan results no longer freeze the app — biggest 500 items shown first",
-    "Fix: double-tapping Delete no longer stacks dialogs; scanning and deleting no longer clash",
-    "Update prompt: tapping Later now reliably reminds you next launch, and double update downloads are prevented"
+    "New name: Neshious Clear is now CleanSweep — look for CleanSweep on your home screen after updating",
+    "New icon: a broom with sparkles, so it is easy to spot",
+    "Same app: updates in place over Neshious Clear and keeps your settings and data — do not uninstall",
+    "All your cleaner tools are unchanged: storage overview, app caches, junk scanner and health checklist"
   ]
 }
