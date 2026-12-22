@@ -1,11 +1,14 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
-  "changelog": "ClearFeed 1.0.1: self-updating switched on — future updates arrive in-app with a prompt showing the new features. Plus a full error sweep with fixes (see features).",
+  "changelog": "ClearFeed 1.0.2: faster DNS blocking and reliability fixes.",
   "features": [
-    "Self-updating switched on via GitHub — future updates arrive in-app",
-    "Update prompt shows new & improved features",
-    "Error sweep: malformed DNS packets can no longer kill blocking, upstream replies are verified, blocked counter and ON/OFF state stay correct, layout scrolls on small screens"
+    "Faster: DNS lookups now run in parallel — one slow lookup no longer stalls all the others",
+    "Fix: if the blocking tunnel ever dies, the app now shows OFF honestly and Turn ON revives it (no more silent DNS blackhole)",
+    "Fix: Always-on VPN enabled in Android Settings now starts blocking correctly",
+    "Improved: blocked HTTPS/SVCB lookups get a clean answer so apps fall back properly; large DNS answers are no longer truncated",
+    "Fix: ON/OFF status and the permission-denied message now display correctly",
+    "Update prompt: tapping Later now reliably reminds you next launch, and double update downloads are prevented"
   ]
 }
