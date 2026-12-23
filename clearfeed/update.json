@@ -1,12 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
-  "changelog": "AdShield 1.0.5: more reliable ON/OFF switching — quickly turning AdShield off and back on can no longer make it switch itself off again. Same free DNS ad/tracker blocking, settings and blocked count kept.",
+  "changelog": "AdShield 1.0.6: reliability and DNS hardening — fast OFF/ON switching can no longer race and kill the fresh session, malformed or fragmented DNS packets are rejected instead of parsed, blocked answers echo the query class correctly, and upstream answers are validated before use. Same free DNS ad/tracker blocking, settings and blocked count kept.",
   "features": [
-    "Fixed: fast OFF then ON switching no longer turns AdShield back off by itself",
-    "More reliable tunnel restart after toggling",
-    "Same protection: DNS ad/tracker blocking in apps and browsers, free forever, no account",
-    "Settings and blocked count carry over — installs over your current AdShield"
+    "Fixed: fast OFF then ON can no longer race and switch the new session off",
+    "Malformed/fragmented DNS packets are rejected safely",
+    "Blocked-domain answers are more correct for all query types",
+    "Upstream DNS answers are validated before use",
+    "Same protection: DNS ad/tracker blocking in apps and browsers, free forever, no account"
   ]
 }
