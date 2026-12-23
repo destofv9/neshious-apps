@@ -1,12 +1,12 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk",
-  "changelog": "Social Stats 1.1.4: YouTube refresh fixed for Shorts pages with no videoDetails (views now read from the video's own description header, hex-escaped mobile markup included), a partial refresh (likes only) now still tries the fallback for views, and starting figures updated to Ep1 565/17, Ep2 26/2, 6 subscribers (23 Dec) without ever lowering higher refreshed numbers.",
+  "changelog": "Social Stats 1.1.5: new prominent YouTube Subscribers section at the top \u2014 big subscriber count for @Neshious, refresh button, growth since last change, history graph + recent changes, goal progress, next milestone and progress to 1,000 subs for monetization. Snapshots now record subscribers.",
   "features": [
-    "YouTube views fixed on Shorts pages missing videoDetails (Ep2 26 views now reads)",
-    "Partial refresh no longer blocks the fallback \u2014 views keep trying",
-    "Starting figures 565/17, 26/2, 6 subs; never overwrites higher numbers",
-    "Diagnostics + last-refreshed time under each post"
+    "\u25b6\ufe0f YouTube Subscribers card with big count at top",
+    "\ud83d\udd04 One-tap subscriber refresh",
+    "\ud83d\udcc8 Subscriber history graph + recent changes",
+    "\ud83c\udfaf Subs goal, next milestone & 1,000-sub monetization progress"
   ],
-  "versionCode": 7,
-  "versionName": "1.1.4"
+  "versionCode": 8,
+  "versionName": "1.1.5"
 }
