@@ -1,12 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk",
-  "changelog": "CleanSweep 1.0.4: updates itself inside the app \u2014 download progress, safety checks, then Android install. No browser, no link.",
+  "changelog": "CleanSweep 1.0.5: update reliability fixes — in-app updates now work on Android 8/8.1 too, the allow-installs step resumes even if you come back and grant it later, incomplete downloads are detected and can be retried, and clearing CleanSweep's cache can no longer interrupt a downloading update. Huge-folder scans are capped safely.",
   "features": [
-    "In-app update: tap Update now and CleanSweep downloads the update itself with a progress bar \u2014 no browser or external link",
-    "Safety check before installing: verifies it is really CleanSweep, the right version, and signed with the same key",
-    "If Android asks to allow installs, allow it and come back \u2014 the update continues by itself",
-    "Same app and data: installs over your current CleanSweep, no uninstall needed"
+    "Fixed: in-app updates now install correctly on Android 8 and 8.1",
+    "Allow-installs step: grant it whenever you come back — the update still continues by itself",
+    "Incomplete update downloads are now detected with a clear retry message",
+    "Clearing CleanSweep cache waits while an update is downloading, so it can't break the update",
+    "Safer junk scan on very large folders (photos/videos/documents still never pre-ticked)"
   ]
 }
