@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk",
-  "changelog": "CleanSweep 1.0.5: update reliability fixes — in-app updates now work on Android 8/8.1 too, the allow-installs step resumes even if you come back and grant it later, incomplete downloads are detected and can be retried, and clearing CleanSweep's cache can no longer interrupt a downloading update. Huge-folder scans are capped safely.",
+  "changelog": "CleanSweep 1.0.6: safer junk scan — duplicate files are now shown for you to judge but never pre-ticked (they are matched by name and size only), and backup/contact/database files are never pre-ticked either. App sizes now include cache in the total, Usage Access grants stick on more phones, and a failed update-install prompt can always be retried.",
   "features": [
-    "Fixed: in-app updates now install correctly on Android 8 and 8.1",
-    "Allow-installs step: grant it whenever you come back — the update still continues by itself",
-    "Incomplete update downloads are now detected with a clear retry message",
-    "Clearing CleanSweep cache waits while an update is downloading, so it can't break the update",
-    "Safer junk scan on very large folders (photos/videos/documents still never pre-ticked)"
+    "Safer: duplicates are shown but never pre-ticked — you decide",
+    "Backup, contact, database and more personal files are never pre-ticked",
+    "App list totals now include cache size",
+    "Usage Access grant now sticks on phones that kept asking again",
+    "Fixed: a failed update prompt no longer blocks retrying the update"
   ]
 }
