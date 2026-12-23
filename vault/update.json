@@ -1,12 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk",
-  "changelog": "SafeBackup 1.0.4: password-protected backups now detect truncation/tampering at the end of the file, a backup where no file could be read no longer reports success, and cancelling a restore cleans up its temporary copy.",
+  "changelog": "SafeBackup 1.0.5: after a restore finishes, fails or is cancelled, the temporary copy of your backup is now deleted straight away instead of lingering in the app cache. A restore where no file could be restored now says so honestly instead of reporting complete.",
   "features": [
-    "Encrypted backups detect truncated or tampered files \u2014 no silent partial restore",
-    "Backup that could not read any file now fails honestly instead of saying complete",
-    "Cancelling restore/password dialogs deletes the temporary copy",
+    "Restore temporary copy deleted as soon as restore ends, fails or is cancelled",
+    "Restore that restored nothing now reports failure honestly",
     "Older .nvault backups still open; settings and data kept"
   ]
 }
