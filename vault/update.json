@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk",
-  "changelog": "SafeBackup now updates itself inside the app: tap Update now and it downloads with progress and installs right here — no browser, no links to open or paste. The update is checked (same app, exact new version, same signature) before installing, and if Android asks you to allow installs, it continues by itself when you come back.",
+  "changelog": "SafeBackup 1.0.4: password-protected backups now detect truncation/tampering at the end of the file, a backup where no file could be read no longer reports success, and cancelling a restore cleans up its temporary copy.",
   "features": [
-    "Updates download and install inside the app with a progress bar — no browser or links",
-    "Update verified before installing: same app, exact new version, same signature",
-    "Allow-installs step now continues automatically when you return to the app",
-    "Settings and data kept — installs over the old version"
+    "Encrypted backups detect truncated or tampered files \u2014 no silent partial restore",
+    "Backup that could not read any file now fails honestly instead of saying complete",
+    "Cancelling restore/password dialogs deletes the temporary copy",
+    "Older .nvault backups still open; settings and data kept"
   ]
 }
