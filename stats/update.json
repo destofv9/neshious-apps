@@ -1,1 +1,12 @@
-{"apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk", "changelog": "Social Stats 1.1.3: deep fix for wrong YouTube figures - anchored parsing (recommended videos no longer counted), consent/gzip handling, lightweight Innertube fallback, corrected Ep1 143/8 Ep2 7/1 subs 3, diagnostics under each post.", "features": ["YouTube figures fixed properly: own video counts only, not recommended videos", "Subscribers from channel header (3 now), Ep1 143 views/8 likes, Ep2 7/1", "Refresh fallback + diagnostics showing source/error under each post"], "versionCode": 6, "versionName": "1.1.3"}
+{
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk",
+  "changelog": "Social Stats 1.1.4: YouTube refresh fixed for Shorts pages with no videoDetails (views now read from the video's own description header, hex-escaped mobile markup included), a partial refresh (likes only) now still tries the fallback for views, and starting figures updated to Ep1 565/17, Ep2 26/2, 6 subscribers (23 Dec) without ever lowering higher refreshed numbers.",
+  "features": [
+    "YouTube views fixed on Shorts pages missing videoDetails (Ep2 26 views now reads)",
+    "Partial refresh no longer blocks the fallback \u2014 views keep trying",
+    "Starting figures 565/17, 26/2, 6 subs; never overwrites higher numbers",
+    "Diagnostics + last-refreshed time under each post"
+  ],
+  "versionCode": 7,
+  "versionName": "1.1.4"
+}
