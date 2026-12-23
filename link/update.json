@@ -1,13 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk",
-  "changelog": "MirrorLink 1.0.4: update and sharing reliability fixes — in-app updates now work on Android 8/8.1 too, the allow-installs step resumes even if you grant it later, tapping Later reminds you again next launch, the notification permission and screen-capture dialogs no longer clash on Android 13+, and the sharing server rejects oversized requests. Sharing stays consent-based, PIN-protected and same-WiFi only.",
+  "changelog": "MirrorLink 1.0.5: sharing and viewer reliability — the sharing server now bounds connections so a flood on the WiFi cannot exhaust the phone, PIN lockout survives floods from other addresses, rotating the shared phone mid-frame no longer corrupts frames, and the viewer cleanly reports a lost/bad stream instead of polling forever. Sharing stays consent-based, PIN-protected and same-WiFi only.",
   "features": [
-    "Fixed: in-app updates now install correctly on Android 8 and 8.1",
-    "Allow-installs step: grant it whenever you come back — the update still continues by itself",
-    "Tapping Later on an update now reminds you again next time you open the app",
-    "Fixed Android 13+ start-sharing dialogs clashing (notification permission, then screen capture)",
-    "Hardened sharing server against oversized requests — still PIN + same WiFi only, visible stop anytime"
+    "Sharing server hardened against connection floods on your WiFi",
+    "PIN lockout can no longer be wiped by other addresses flooding in",
+    "Rotating the shared phone no longer corrupts the picture",
+    "Viewer reports a lost connection cleanly instead of spinning forever",
+    "Fixed: a failed update prompt no longer blocks retrying the update"
   ]
 }
