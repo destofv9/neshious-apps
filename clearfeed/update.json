@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
-  "changelog": "AdShield 1.0.4: updates now happen fully inside AdShield — tap Update now and it downloads with a progress bar and installs in place. No browser, nothing to paste. Your settings and blocked count carry over.",
+  "changelog": "AdShield 1.0.5: more reliable ON/OFF switching — quickly turning AdShield off and back on can no longer make it switch itself off again. Same free DNS ad/tracker blocking, settings and blocked count kept.",
   "features": [
-    "NEW: updates download and install inside AdShield with a progress bar — no browser, no pasting anything",
-    "If Android asks you to allow installs, AdShield continues the update by itself when you come back",
-    "Every update is checked before installing so only a genuine newer AdShield can replace this one",
-    "Same protection: DNS ad/tracker blocking in apps and browsers, free forever, no account"
+    "Fixed: fast OFF then ON switching no longer turns AdShield back off by itself",
+    "More reliable tunnel restart after toggling",
+    "Same protection: DNS ad/tracker blocking in apps and browsers, free forever, no account",
+    "Settings and blocked count carry over — installs over your current AdShield"
   ]
 }
