@@ -1,12 +1,12 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk",
-  "changelog": "Social Stats 1.1.5: new prominent YouTube Subscribers section at the top \u2014 big subscriber count for @Neshious, refresh button, growth since last change, history graph + recent changes, goal progress, next milestone and progress to 1,000 subs for monetization. Snapshots now record subscribers.",
+  "changelog": "Social Stats 1.1.6: bug-fix update — the app now reports its real installed version to the page (it was one version behind), post links with quotes in them can no longer break the post buttons, and typed numbers/goals can no longer go negative. YouTube Subscribers card, refresh and parser unchanged.",
   "features": [
-    "\u25b6\ufe0f YouTube Subscribers card with big count at top",
-    "\ud83d\udd04 One-tap subscriber refresh",
-    "\ud83d\udcc8 Subscriber history graph + recent changes",
-    "\ud83c\udfaf Subs goal, next milestone & 1,000-sub monetization progress"
+    "🔧 Correct app version reporting inside the app",
+    "🔗 Post links with quotes no longer break Refresh/Edit/Open buttons",
+    "🔢 Manual numbers and goals clamped — no negative counts",
+    "▶️ YouTube Subscribers card and anchored parser unchanged"
   ],
-  "versionCode": 8,
-  "versionName": "1.1.5"
+  "versionCode": 9,
+  "versionName": "1.1.6"
 }
