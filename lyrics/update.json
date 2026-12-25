@@ -1,14 +1,1 @@
-{
-  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "Fixes the update prompt coming back every launch — LyricPlay now checks your real installed version, so once you update, it stays quiet until a genuinely newer version.",
-  "features": [
-    "✅ Fixed: no more asking to update again after you already updated",
-    "✅ Fixed: Settings now shows your correct LyricPlay version (1.1.0)",
-    "🔎 Smarter update check: reads the installed version from Android itself",
-    "⚠️ Unavailable songs keep their badge, alternatives, manual add, MP3 import and saved list",
-    "▶️ Online Play, previews, free full songs and downloads keep working as before",
-    "Your favorites, downloads, My Music imports and settings stay exactly as they are"
-  ],
-  "versionCode": 11,
-  "versionName": "1.1.0"
-}
+{"apkUrl":"https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk","changelog":"Karaoke now syncs to where the 30-second preview actually starts inside the song, and LyricPlay checks for a legal free full version of mainstream songs.","features":["🎤 Fixed karaoke sync: highlighting starts at the preview's start point in the song (about 0:45), not the intro","🎯 Tap Sync then tap the line you hear to align lyrics exactly — saved per song, with −2s/+2s fine tune","🌫️ Lyric lines outside the 30s clip are dimmed so you can see what the preview covers","🆓 Full song free check: if the artist uploaded the whole track free, play it in full with karaoke from 0:00","▶️ Online Play stays: mainstream hits keep the official 30s preview, free full songs and your imported MP3s play whole","Your favorites, downloads, My Music imports and settings stay exactly as they are"],"versionCode":12,"versionName":"1.2.0"}
