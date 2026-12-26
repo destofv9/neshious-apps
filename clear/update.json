@@ -1,13 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk",
-  "changelog": "CleanSweep 1.0.6: safer junk scan — duplicate files are now shown for you to judge but never pre-ticked (they are matched by name and size only), and backup/contact/database files are never pre-ticked either. App sizes now include cache in the total, Usage Access grants stick on more phones, and a failed update-install prompt can always be retried.",
+  "changelog": "CleanSweep 1.0.7: downloads in progress (.part/.crdownload) are shown but never pre-ticked, so one tap can't kill a running download. Huge folder trees are capped safely during scans, and if Usage Access was turned off the app list now says so instead of showing empty.",
   "features": [
-    "Safer: duplicates are shown but never pre-ticked — you decide",
-    "Backup, contact, database and more personal files are never pre-ticked",
-    "App list totals now include cache size",
-    "Usage Access grant now sticks on phones that kept asking again",
-    "Fixed: a failed update prompt no longer blocks retrying the update"
+    "In-progress downloads are never pre-ticked for deletion",
+    "Safer scan of very large folder trees (no freeze)",
+    "App list explains itself if Usage Access was turned off",
+    "Same free cleaning, settings kept \u2014 updates inside the app"
   ]
 }
