@@ -1,14 +1,14 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk",
-  "changelog": "Social Stats 1.2.0: link your own accounts on each phone. First-run setup wizard for YouTube, Facebook, Instagram, TikTok, X and Threads handles/profile links; public follower/subscriber refresh where available and manual numbers where platforms hide them. Fresh installs start blank; existing posts, goals and subscriber history migrate. No passwords are requested or stored.",
+  "changelog": "Social Stats 1.3.0: adapts to your phone — light/dark follows your system setting, text follows your font size, and layout fits small, large and folding screens. Linking your own accounts stays password-free: official analytics opens the platform's own app/site for sign-in on their official screen, and no password is ever asked for or stored here. Fresh installs still start blank. Bug fixes: lookalike links are rejected, refresh can no longer run twice at once or hang forever, typing is not wiped by a refresh, and storage-full saving warns you.",
   "features": [
-    "🧭 First-run wizard: link your own YouTube, Facebook, Instagram, TikTok, X and Threads accounts",
-    "👥 Per-account followers/subscribers with public refresh where available",
-    "✍️ Manual follower numbers where platforms hide counts behind login",
-    "✏️ Edit or remove any linked account on this phone",
-    "🔒 No passwords or API keys — public handles/profile links only",
-    "📦 Existing posts, goals and YouTube subscriber history migrate automatically"
+    "🌗 Light/dark, font size and screen-size adaptation for your phone",
+    "🔗 Link your own accounts — public handles only, no passwords stored",
+    "🔐 Official analytics opens the platform's own sign-in screen",
+    "🛡️ Lookalike platform links rejected",
+    "🔄 Refresh race/timeout fixes; typing survives a refresh",
+    "📦 Fresh installs start blank; existing accounts and history kept"
   ],
-  "versionCode": 10,
-  "versionName": "1.2.0"
+  "versionCode": 11,
+  "versionName": "1.3.0"
 }
