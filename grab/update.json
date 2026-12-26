@@ -1,14 +1,14 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
+  "versionCode": 7,
+  "versionName": "1.1.5",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk",
-  "changelog": "Updates now happen fully inside ClipGrab — no links, no browser, nothing to paste.",
+  "changelog": "ClipGrab now adapts to your phone and explains permissions before Android asks — and a fix so updates validate correctly on Android 8/8.1.",
   "features": [
-    "Update inside the app: tap Update now and ClipGrab downloads + installs itself",
-    "See the download progress % while the update downloads",
-    "Safer updates: ClipGrab checks the update is really ClipGrab, the right version and signed with the same key before installing",
-    "If Android asks permission to install, allow it and come back — the update continues by itself",
-    "Simpler Settings: just Check for updates — no update link to paste anymore",
-    "Your downloads, history and settings stay exactly as they are"
+    "📱 New 'This phone & permissions' card: your Android version, screen size, and what each permission is for",
+    "🔐 Storage permission (Android 8/9 only) is explained before Android asks, with retry or Settings if you deny it",
+    "⬆️ Install-updates permission is explained first; denying it just postpones the update, with a retry option",
+    "🖥️ Better fit on small phones (quality buttons wrap) and tablets/foldables (centred column)",
+    "🔑 Login-only videos now clearly say: sign in only in the official app/browser — ClipGrab has no login and never asks for your password",
+    "🐛 Fixed update validation crashing on Android 8/8.1, clearer not-enough-storage errors, and your downloads/history/settings stay"
   ]
 }
