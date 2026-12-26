@@ -1,1 +1,13 @@
-{"apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk", "changelog": "Daily Ledger 1.0.8: calculator, converter and notes polish. Updates download and install inside the app, with download progress shown.", "features": ["Calculator, converter and notes polish", "Updates download and install inside Daily Ledger \u2014 no browser needed", "Download progress percentage while updating", "If you allow installs in Settings, the update continues by itself when you come back"], "versionCode": 9, "versionName": "1.0.8"}
+{
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
+  "changelog": "Daily Ledger 1.1.0: calculator, converter and notes now adapt to your phone — light/dark follows your system setting, text follows your font size, and the layout fits small, large, landscape and folding screens without losing your place. Update installs are explained before Android asks for permission, and declining keeps the app working as is. No account or sign-in is needed. Bug fixes for storage-full saving and double back presses.",
+  "features": [
+    "🌗 Light/dark and font size follow your phone settings",
+    "📱 Layout fits small, large, landscape and folding screens",
+    "🙋 Update-install permission explained first; declining is fine",
+    "📝 Notes warn you if storage is full instead of silently not saving",
+    "🐛 Calculator, converter and notes polish"
+  ],
+  "versionCode": 10,
+  "versionName": "1.1.0"
+}
