@@ -40,6 +40,9 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 ### PostPulse — Live posting-limit counter and weekly clip budget tracker (v1.1.1)
 ## [⬇️ DOWNLOAD PostPulse APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk)
 
+### AppVault — Your personal app store — all 11 apps, update badges, install/update inside the app (v1.0.0)
+## [⬇️ DOWNLOAD AppVault APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk)
+
 **After downloading:** open the APK, allow "install unknown apps" for your browser/Files if asked, and on a Play Protect warning tap **More details → Install anyway**. Updates after that arrive inside each app.
 
 ---
@@ -72,6 +75,7 @@ Every app checks for updates on launch. When a new version is available, the app
 | [`stats/`](stats/) | Social Stats | 1.3.0 | Social growth, leaderboard, charts, goals, insights and milestones | [neshious-stats.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk) |
 | [`anipulse/`](anipulse/) | AniPulse | 1.4.1 | Watch anime streams in-app | [anipulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/anipulse/anipulse.apk) |
 | [`postpulse/`](postpulse/) | PostPulse | 1.1.1 | Live posting-limit counter and weekly clip budget tracker | [postpulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk) |
+| [`appvault/`](appvault/) | AppVault | 1.0.0 | Your personal app store — all 11 apps, update badges, install/update inside the app | [appvault.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk) |
 
 ### Install
 1. Download the APK above.
