@@ -40,7 +40,7 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 ### PostPulse — Live posting-limit counter and weekly clip budget tracker (v1.1.1)
 ## [⬇️ DOWNLOAD PostPulse APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk)
 
-### NovaStore — Your personal app store — all 11 apps, update badges, install/update inside the app (v1.1.1)
+### NovaStore — Your personal app store — all 11 apps, update badges, install/update inside the app (v1.1.2)
 ## [⬇️ DOWNLOAD NovaStore APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk)
 
 **After downloading:** open the APK, allow "install unknown apps" for your browser/Files if asked, and on a Play Protect warning tap **More details → Install anyway**. Updates after that arrive inside each app.
