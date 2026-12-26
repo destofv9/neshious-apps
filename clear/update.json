@@ -1,12 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk",
-  "changelog": "CleanSweep 1.0.7: downloads in progress (.part/.crdownload) are shown but never pre-ticked, so one tap can't kill a running download. Huge folder trees are capped safely during scans, and if Usage Access was turned off the app list now says so instead of showing empty.",
+  "changelog": "CleanSweep 1.0.8: fits your phone better — layout now adapts to screen size, density, rotation, foldables and tablets instead of stretching. Usage Access is explained before Android Settings opens (declining is fine, everything else still works, and granting it loads app sizes automatically). Cancelling the folder picker now says so, and delete results honestly report any files that could not be deleted. No account, no password, nothing deleted without your tap.",
   "features": [
-    "In-progress downloads are never pre-ticked for deletion",
-    "Safer scan of very large folder trees (no freeze)",
-    "App list explains itself if Usage Access was turned off",
-    "Same free cleaning, settings kept \u2014 updates inside the app"
+    "Layout adapts to your screen: phone, tablet, foldable, landscape and split-screen",
+    "Usage Access explained first — decline and the rest still works",
+    "Folder-picker cancel and partial deletes now reported honestly",
+    "Update-install permission explained before Settings opens",
+    "Same free cleaning, settings kept — updates inside the app"
   ]
 }
