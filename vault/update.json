@@ -1,11 +1,14 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.1.0",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk",
-  "changelog": "SafeBackup 1.0.5: after a restore finishes, fails or is cancelled, the temporary copy of your backup is now deleted straight away instead of lingering in the app cache. A restore where no file could be restored now says so honestly instead of reporting complete.",
+  "changelog": "SafeBackup 1.1.0: adapts to your phone — light/dark follows your system setting, text follows your font size, and layout fits small, large and folding screens. Media and notification permissions are now explained before Android asks, only for the categories you tick, and saying no keeps folder backup and everything else working. Drive sign-in stays on Google/Android's official picker; no Google password is ever typed or stored here. Bug fixes: readable dropdowns, partial media permission scans what you allowed, reminder checkbox tells the truth if notifications are declined, and updates can install on Android 8/8.1.",
   "features": [
-    "Restore temporary copy deleted as soon as restore ends, fails or is cancelled",
-    "Restore that restored nothing now reports failure honestly",
-    "Older .nvault backups still open; settings and data kept"
+    "🌗 Light/dark, font size and screen-size adaptation for your phone",
+    "🙋 Permissions explained before Android asks — only for ticked categories",
+    "🚫 Saying no is fine: folder backup works with no media permission",
+    "🔐 Drive sign-in only on Google/Android's official picker — no password stored",
+    "🔔 Reminder only switches on if notifications are allowed",
+    "🐛 Dropdown, scan and Android 8 update-install fixes"
   ]
 }
