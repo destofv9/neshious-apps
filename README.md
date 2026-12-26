@@ -7,37 +7,37 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 > **Want an app? Tap its big DOWNLOAD button below.** Each button downloads that app's APK file directly. Android 8+ required. Free and ad-free.
 > Prefer a downloads-only page? See [`DOWNLOAD.md`](DOWNLOAD.md).
 
-### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.4)
+### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.5)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
-### Wingman — Suggests what to text next from a conversation screenshot (v1.0.6)
+### Wingman — Suggests what to text next from a conversation screenshot (v1.0.7)
 ## [⬇️ DOWNLOAD Wingman APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk)
 
-### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.0)
+### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.1)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
-### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.0.7)
+### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.0.8)
 ## [⬇️ DOWNLOAD CleanSweep APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk)
 
-### AdShield — DNS ad-blocking for the phone (v1.0.7)
+### AdShield — DNS ad-blocking for the phone (v1.0.8)
 ## [⬇️ DOWNLOAD AdShield APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk)
 
-### MirrorLink — Consent-based phone-to-phone screen view/control on same WiFi (v1.0.5)
+### MirrorLink — Consent-based phone-to-phone screen view/control on same WiFi (v1.0.6)
 ## [⬇️ DOWNLOAD MirrorLink APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk)
 
-### SafeBackup — Phone file backup to Drive/Downloads, optional encryption (v1.0.5)
+### SafeBackup — Phone file backup to Drive/Downloads, optional encryption (v1.1.0)
 ## [⬇️ DOWNLOAD SafeBackup APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk)
 
-### Daily Ledger — Calculator, unit converter, notes and saved apps (v1.0.8)
+### Daily Ledger — Calculator, unit converter, notes and saved apps (v1.1.0)
 ## [⬇️ DOWNLOAD Daily Ledger APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk)
 
-### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.2.0)
+### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.3.0)
 ## [⬇️ DOWNLOAD Social Stats APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk)
 
-### AniPulse — Watch anime streams in-app (v1.4.0)
+### AniPulse — Watch anime streams in-app (v1.4.1)
 ## [⬇️ DOWNLOAD AniPulse APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/anipulse/anipulse.apk)
 
-### PostPulse — Live posting-limit counter and weekly clip budget tracker (v1.1.0)
+### PostPulse — Live posting-limit counter and weekly clip budget tracker (v1.1.1)
 ## [⬇️ DOWNLOAD PostPulse APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk)
 
 **After downloading:** open the APK, allow "install unknown apps" for your browser/Files if asked, and on a Play Protect warning tap **More details → Install anyway**. Updates after that arrive inside each app.
@@ -61,17 +61,17 @@ Every app checks for updates on launch. When a new version is available, the app
 
 | Folder | App | Version | Purpose | Download |
 |---|---|---|---|---|
-| [`grab/`](grab/) | ClipGrab | 1.1.4 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
-| [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.6 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
-| [`lyrics/`](lyrics/) | LyricPlay | 1.5.0 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
-| [`clear/`](clear/) | CleanSweep | 1.0.7 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
-| [`clearfeed/`](clearfeed/) | AdShield | 1.0.7 | DNS ad-blocking for the phone | [clearfeed-phone.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk) |
-| [`link/`](link/) | MirrorLink | 1.0.5 | Consent-based phone-to-phone screen view/control on same WiFi | [neshious-link.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk) |
-| [`vault/`](vault/) | SafeBackup | 1.0.5 | Phone file backup to Drive/Downloads, optional encryption | [neshious-vault.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk) |
-| [`daily-ledger/`](daily-ledger/) | Daily Ledger | 1.0.8 | Calculator, unit converter, notes and saved apps | [daily-ledger.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk) |
-| [`stats/`](stats/) | Social Stats | 1.2.0 | Social growth, leaderboard, charts, goals, insights and milestones | [neshious-stats.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk) |
-| [`anipulse/`](anipulse/) | AniPulse | 1.4.0 | Watch anime streams in-app | [anipulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/anipulse/anipulse.apk) |
-| [`postpulse/`](postpulse/) | PostPulse | 1.1.0 | Live posting-limit counter and weekly clip budget tracker | [postpulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk) |
+| [`grab/`](grab/) | ClipGrab | 1.1.5 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
+| [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.7 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
+| [`lyrics/`](lyrics/) | LyricPlay | 1.5.1 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
+| [`clear/`](clear/) | CleanSweep | 1.0.8 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
+| [`clearfeed/`](clearfeed/) | AdShield | 1.0.8 | DNS ad-blocking for the phone | [clearfeed-phone.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk) |
+| [`link/`](link/) | MirrorLink | 1.0.6 | Consent-based phone-to-phone screen view/control on same WiFi | [neshious-link.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk) |
+| [`vault/`](vault/) | SafeBackup | 1.1.0 | Phone file backup to Drive/Downloads, optional encryption | [neshious-vault.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk) |
+| [`daily-ledger/`](daily-ledger/) | Daily Ledger | 1.1.0 | Calculator, unit converter, notes and saved apps | [daily-ledger.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk) |
+| [`stats/`](stats/) | Social Stats | 1.3.0 | Social growth, leaderboard, charts, goals, insights and milestones | [neshious-stats.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk) |
+| [`anipulse/`](anipulse/) | AniPulse | 1.4.1 | Watch anime streams in-app | [anipulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/anipulse/anipulse.apk) |
+| [`postpulse/`](postpulse/) | PostPulse | 1.1.1 | Live posting-limit counter and weekly clip budget tracker | [postpulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk) |
 
 ### Install
 1. Download the APK above.
