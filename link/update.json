@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk",
-  "changelog": "MirrorLink 1.0.5: sharing and viewer reliability — the sharing server now bounds connections so a flood on the WiFi cannot exhaust the phone, PIN lockout survives floods from other addresses, rotating the shared phone mid-frame no longer corrupts frames, and the viewer cleanly reports a lost/bad stream instead of polling forever. Sharing stays consent-based, PIN-protected and same-WiFi only.",
+  "changelog": "MirrorLink 1.0.6: fits both phones better — layout and the viewer picture now adapt to screen size, density, rotation, foldables and tablets. The session PIN is masked while typing, cleared after connecting and forgotten on disconnect (never saved; new PIN every session). The sharing-notification permission is explained before Android asks, and declining still lets you share. Fixed a possible screenshot crash. Sharing stays consent-based, PIN-protected and same-WiFi only.",
   "features": [
-    "Sharing server hardened against connection floods on your WiFi",
-    "PIN lockout can no longer be wiped by other addresses flooding in",
-    "Rotating the shared phone no longer corrupts the picture",
-    "Viewer reports a lost connection cleanly instead of spinning forever",
-    "Fixed: a failed update prompt no longer blocks retrying the update"
+    "Layout and viewer picture adapt to each phone's screen and rotation",
+    "PIN masked, cleared after connecting, forgotten on disconnect — never saved",
+    "Notification permission explained first — decline and still share",
+    "Fixed: screenshot could crash while a new frame arrived",
+    "Update-install permission explained before Settings opens"
   ]
 }
