@@ -35,7 +35,7 @@
 ### PostPulse — Live posting-limit counter and weekly clip budget tracker (v1.1.1)
 ## [⬇️ DOWNLOAD PostPulse APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk)
 
-### NovaStore — Your personal app store — all 11 apps, update badges, install/update inside the app (v1.1.1)
+### NovaStore — Your personal app store — all 11 apps, update badges, install/update inside the app (v1.1.2)
 ## [⬇️ DOWNLOAD NovaStore APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk)
 
 ## Install
