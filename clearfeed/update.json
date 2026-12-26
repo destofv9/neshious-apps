@@ -1,12 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
-  "changelog": "AdShield 1.0.7: the ON/OFF status now tells the truth \u2014 after a phone restart, app update or system kill it no longer claims ON while nothing is filtering, and tells you to tap Turn ON again. Fast OFF then ON switching can no longer close the new session. Same free DNS ad/tracker blocking, settings and blocked count kept.",
+  "changelog": "AdShield 1.0.8: fits your phone better — layout adapts to screen size, density, rotation, foldables and tablets. The VPN permission is now explained before Android asks (local DNS filtering only, no account, declining changes nothing). If your connection drops, apps now fail fast instead of hanging on lookups. Removed an unused permission. Same free DNS ad/tracker blocking, settings and blocked count kept.",
   "features": [
-    "Fixed: status no longer falsely shows ON after restart/update",
-    "Clear message when blocking stopped \u2014 one tap to turn back on",
-    "Fixed: fast OFF\u2192ON can no longer kill the new session",
+    "Layout adapts to your screen: phone, tablet, foldable, landscape and split-screen",
+    "VPN permission explained first — local only, no account, decline anytime",
+    "Offline fix: apps fail fast instead of hanging when the connection drops",
+    "Removed an unused permission; update-install permission explained first",
     "Same protection: DNS ad/tracker blocking, free forever, no account"
   ]
 }
