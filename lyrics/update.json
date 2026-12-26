@@ -1,1 +1,15 @@
-{"versionCode": 15, "versionName": "1.5.0", "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk", "changelog": "Recent searches on Home — tap one to search again instantly, remove one with ✕, or Clear them all.", "features": ["🔎 Recent searches section on Home (newest first, saved on your phone)", "↩️ Tap a recent search to rerun it", "✕ Remove a single search, or Clear to wipe them all", "🎛️ Song-page + notification player controls, karaoke sync and online Play stay as they are"]}
+{
+  "versionCode": 16,
+  "versionName": "1.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
+  "changelog": "LyricPlay now adapts to your phone and explains permissions before Android asks — plus download and Android 8/8.1 update fixes.",
+  "features": [
+    "📱 Settings now shows 'This phone & permissions': Android version, screen size, notification/storage/install permission status",
+    "🔔 Notification permission (Android 13+) is explained first and is optional — retry anytime from Settings; music works without it",
+    "💾 Storage permission (Android 8/9 only) is explained before downloading, with 'App only' saving if you deny it",
+    "⬆️ Install-updates permission is explained first; denying it just postpones the update, with a retry option",
+    "🖥️ Better fit on small phones and large screens/tablets",
+    "🐛 Fixed downloads that redirect relatively, duplicate-download races, delete-while-downloading, and update validation crashing on Android 8/8.1",
+    "🎛️ Online Play, song-page + notification controls, karaoke sync and recent searches stay as they are"
+  ]
+}
