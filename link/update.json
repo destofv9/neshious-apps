@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk",
-  "changelog": "MirrorLink 1.0.6: fits both phones better — layout and the viewer picture now adapt to screen size, density, rotation, foldables and tablets. The session PIN is masked while typing, cleared after connecting and forgotten on disconnect (never saved; new PIN every session). The sharing-notification permission is explained before Android asks, and declining still lets you share. Fixed a possible screenshot crash. Sharing stays consent-based, PIN-protected and same-WiFi only.",
+  "changelog": "MirrorLink 1.0.7: view-only now really is view-only — listing or opening apps on the sharing phone needs Remote control enabled there, same as taps. Same-WiFi is enforced on both phones: only private LAN/hotspot addresses can connect, so the PIN is never sent to a public address over the internet. Update reminders now come back when you reopen the app after tapping Later, and a reminder held back during a sharing session appears after it ends. A half-finished update-permission step is forgotten after a while instead of downloading later unprompted.",
   "features": [
-    "Layout and viewer picture adapt to each phone's screen and rotation",
-    "PIN masked, cleared after connecting, forgotten on disconnect — never saved",
-    "Notification permission explained first — decline and still share",
-    "Fixed: screenshot could crash while a new frame arrived",
-    "Update-install permission explained before Settings opens"
+    "View-only fixed: opening apps needs Remote control ON, like taps",
+    "Same-WiFi enforced: public/internet addresses refused on both phones",
+    "Update reminder returns on reopen after Later, and after a session ends",
+    "Stale update-permission step forgotten — no surprise downloads",
+    "Sharing stays consent-based, PIN-protected and same-WiFi only"
   ]
 }
