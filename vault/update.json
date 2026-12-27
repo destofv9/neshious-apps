@@ -1,14 +1,15 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.0",
+  "versionCode": 8,
+  "versionName": "1.1.1",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk",
-  "changelog": "SafeBackup 1.1.0: adapts to your phone — light/dark follows your system setting, text follows your font size, and layout fits small, large and folding screens. Media and notification permissions are now explained before Android asks, only for the categories you tick, and saying no keeps folder backup and everything else working. Drive sign-in stays on Google/Android's official picker; no Google password is ever typed or stored here. Bug fixes: readable dropdowns, partial media permission scans what you allowed, reminder checkbox tells the truth if notifications are declined, and updates can install on Android 8/8.1.",
+  "changelog": "SafeBackup 1.1.1: backup integrity and honesty fixes. A file that fails part-way through copying now stops the backup instead of being saved as a partial file that looks good, and restore only restores files listed in the backup manifest, checking each file's size and fingerprint and skipping/reporting anything partial or not listed. Cancel now works during one huge file (hashing, copying, encrypting, sending to Drive, decrypting and restoring), and a cancelled backup is not uploaded or counted as your last backup. Tapping Not now on the media permission explanation now runs the promised folder-only scan. On Android 14+, choosing only some photos/videos (partial access) now scans exactly those selected items. Scans that could not read everything now say so with counts and show totals as a minimum instead of exact.",
   "features": [
-    "🌗 Light/dark, font size and screen-size adaptation for your phone",
-    "🙋 Permissions explained before Android asks — only for ticked categories",
-    "🚫 Saying no is fine: folder backup works with no media permission",
-    "🔐 Drive sign-in only on Google/Android's official picker — no password stored",
-    "🔔 Reminder only switches on if notifications are allowed",
-    "🐛 Dropdown, scan and Android 8 update-install fixes"
+    "🛡️ Partial files can no longer hide in a backup — a failed copy stops it",
+    "✅ Restore checks every file against the manifest (size + fingerprint)",
+    "🚫 Entries not in the manifest are skipped and reported, never restored",
+    "⏹️ Cancel works mid-file; cancelled backups don't upload or count",
+    "📁 'Not now' on media permission runs the folder-only scan",
+    "🖼️ Android 14+ selected photos/videos (partial access) scan correctly",
+    "⚠️ Incomplete scans warn with counts — totals shown as a minimum"
   ]
 }
