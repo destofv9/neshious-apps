@@ -1,16 +1,14 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "changelog": "Wingman 1.0.7: adapts to your phone, explains permissions before Android asks, and fixes screenshot retry.",
+  "changelog": "Wingman 1.0.8: fixed the first update doing nothing when Android install permission had not been allowed yet — the permission explanation now appears properly after you tap Update now, and tapping Later still keeps Wingman working. Replies, saved items and draft are kept.",
   "features": [
-    "📱 New 'This phone & permissions' card: Android version, screen size and install-permission status",
-    "🖼️ Screenshot picker explained: only the screenshot you choose, no gallery/photos permission; paste text works offline",
-    "⬆️ Install-updates permission is explained first; denying it just postpones the update, with a retry option",
-    "🔁 Fixed re-picking the same screenshot to retry OCR, and stale OCR results overwriting a newer pick",
-    "💾 Saving a reply now warns if phone storage is full instead of failing silently",
-    "🔑 No account, no login, no password — your saved replies, history and draft are kept"
+    "🛠️ Fixed: Update now no longer silently does nothing",
+    "🙋 Install permission explained first; Later is fine",
+    "💬 10 replies per situation, saved replies kept",
+    "🔑 No account, no login, no password"
   ],
   "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "version": "1.0.7",
-  "versionCode": 8,
-  "versionName": "1.0.7"
+  "version": "1.0.8",
+  "versionCode": 9,
+  "versionName": "1.0.8"
 }
