@@ -8,7 +8,7 @@
 ### Wingman — Suggests what to text next from a conversation screenshot (v1.0.8)
 ## [⬇️ DOWNLOAD Wingman APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk)
 
-### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.1)
+### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.2)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
 ### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.0.8)
