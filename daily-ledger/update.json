@@ -1,13 +1,12 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
-  "changelog": "Daily Ledger 1.1.0: calculator, converter and notes now adapt to your phone — light/dark follows your system setting, text follows your font size, and the layout fits small, large, landscape and folding screens without losing your place. Update installs are explained before Android asks for permission, and declining keeps the app working as is. No account or sign-in is needed. Bug fixes for storage-full saving and double back presses.",
+  "changelog": "Daily Ledger 1.1.1: calculator, converter and notes fixes. The update prompt can no longer get stuck off after Android closes the app in the background. Restoring a backup now tells you honestly if storage is full instead of claiming success, and restored entries show their current status straight away. Calculator now understands expressions like (2+3)4. No account or sign-in is needed.",
   "features": [
-    "🌗 Light/dark and font size follow your phone settings",
-    "📱 Layout fits small, large, landscape and folding screens",
-    "🙋 Update-install permission explained first; declining is fine",
-    "📝 Notes warn you if storage is full instead of silently not saving",
-    "🐛 Calculator, converter and notes polish"
+    "🛠️ Fixed: update prompt can no longer get stuck off",
+    "📥 Restore tells you honestly if storage is full",
+    "🧮 Calculator understands (2+3)4-style expressions",
+    "📝 Notes, converter and ledger kept as they were"
   ],
-  "versionCode": 10,
-  "versionName": "1.1.0"
+  "versionCode": 11,
+  "versionName": "1.1.1"
 }
