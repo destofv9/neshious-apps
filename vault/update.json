@@ -1,15 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.1",
+  "versionCode": 9,
+  "versionName": "1.1.2",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk",
-  "changelog": "SafeBackup 1.1.1: backup integrity and honesty fixes. A file that fails part-way through copying now stops the backup instead of being saved as a partial file that looks good, and restore only restores files listed in the backup manifest, checking each file's size and fingerprint and skipping/reporting anything partial or not listed. Cancel now works during one huge file (hashing, copying, encrypting, sending to Drive, decrypting and restoring), and a cancelled backup is not uploaded or counted as your last backup. Tapping Not now on the media permission explanation now runs the promised folder-only scan. On Android 14+, choosing only some photos/videos (partial access) now scans exactly those selected items. Scans that could not read everything now say so with counts and show totals as a minimum instead of exact.",
+  "changelog": "SafeBackup 1.1.2: fixed the update prompt sometimes never appearing again after Android closed the app in the background — tapping Later now only postpones until the next launch, as intended, instead of possibly silencing update checks until the phone restarts the app fully. Backups, settings and restore checks from 1.1.1 are unchanged.",
   "features": [
-    "🛡️ Partial files can no longer hide in a backup — a failed copy stops it",
-    "✅ Restore checks every file against the manifest (size + fingerprint)",
-    "🚫 Entries not in the manifest are skipped and reported, never restored",
-    "⏹️ Cancel works mid-file; cancelled backups don't upload or count",
-    "📁 'Not now' on media permission runs the folder-only scan",
-    "🖼️ Android 14+ selected photos/videos (partial access) scan correctly",
-    "⚠️ Incomplete scans warn with counts — totals shown as a minimum"
+    "🛠️ Fixed: update prompt can no longer get stuck off",
+    "⏰ Later postpones to next launch only, as intended",
+    "🛡️ Backup integrity and restore checks unchanged"
   ]
 }
