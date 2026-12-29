@@ -1,14 +1,15 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "changelog": "Wingman 1.0.8: fixed the first update doing nothing when Android install permission had not been allowed yet — the permission explanation now appears properly after you tap Update now, and tapping Later still keeps Wingman working. Replies, saved items and draft are kept.",
+  "changelog": "Wingman 1.0.9: fixed the update prompt sometimes never appearing again after Android closed the app in the background, so update checks work on every launch again. Reading a screenshot now times out with a clear message instead of hanging on a slow connection, an older screenshot can no longer overwrite a newer one's status, tapping a history item keeps it as your draft, and Wingman warns you if storage is full instead of silently not saving. Your text also stays out of Android cloud backup, matching the on-phone-only promise. Replies, saved items and draft are kept.",
   "features": [
-    "🛠️ Fixed: Update now no longer silently does nothing",
-    "🙋 Install permission explained first; Later is fine",
-    "💬 10 replies per situation, saved replies kept",
+    "🛠️ Fixed: update prompt can no longer get stuck off",
+    "📸 Screenshot reading times out clearly on slow connections",
+    "💬 History tap keeps your draft; storage-full warns you",
+    "🔒 Your text stays out of cloud backup",
     "🔑 No account, no login, no password"
   ],
   "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "version": "1.0.8",
-  "versionCode": 9,
-  "versionName": "1.0.8"
+  "version": "1.0.9",
+  "versionCode": 10,
+  "versionName": "1.0.9"
 }
