@@ -43,7 +43,7 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 ### NovaStore — Your personal app store — all 11 apps, update badges, install/update inside the app (v1.2.3)
 ## [⬇️ DOWNLOAD NovaStore APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk)
 
-### FetchFlow — Browser download manager (v1.0.1)
+### FetchFlow — Browser download manager (v1.1.0)
 ## [⬇️ DOWNLOAD FetchFlow APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk)
 
 **After downloading:** open the APK, allow "install unknown apps" for your browser/Files if asked, and on a Play Protect warning tap **More details → Install anyway**. Updates after that arrive inside each app.
@@ -70,7 +70,7 @@ Every app checks for updates on launch. When a new version is available, the app
 | [`grab/`](grab/) | ClipGrab | 1.1.5 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
 | [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.9 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
 | [`lyrics/`](lyrics/) | LyricPlay | 1.5.1 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
-| [`fetchflow/`](fetchflow/) | FetchFlow | 1.0.1 | Browser download manager | [fetchflow.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk) |
+| [`fetchflow/`](fetchflow/) | FetchFlow | 1.1.0 | Browser download manager | [fetchflow.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk) |
 | [`clear/`](clear/) | CleanSweep | 1.1.0 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
 | [`clearfeed/`](clearfeed/) | AdShield | 1.0.9 | DNS ad-blocking for the phone | [clearfeed-phone.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk) |
 | [`link/`](link/) | MirrorLink | 1.0.7 | Consent-based phone-to-phone screen view/control on same WiFi | [neshious-link.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk) |
