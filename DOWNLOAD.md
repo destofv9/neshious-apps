@@ -5,13 +5,13 @@
 ### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.5)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
-### Wingman — Suggests what to text next from a conversation screenshot (v1.0.8)
+### Wingman — Suggests what to text next from a conversation screenshot (v1.0.9)
 ## [⬇️ DOWNLOAD Wingman APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk)
 
 ### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.1)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
-### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.0.9)
+### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.0)
 ## [⬇️ DOWNLOAD CleanSweep APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk)
 
 ### AdShield — DNS ad-blocking for the phone (v1.0.9)
