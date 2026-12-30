@@ -1,12 +1,12 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk",
-  "changelog": "Social Stats 1.4.0: your posts now add themselves. Link your YouTube channel and Facebook profile once, and the app automatically finds your new YouTube videos/Shorts (public channel feed) and public Facebook Reels on open and on refresh \u2014 no more pasting post links. New posts are marked auto-added, duplicates in different link forms are skipped, and a post you delete stays deleted. Fresh installs still start blank; no password is ever asked for or stored.",
+  "changelog": "Social Stats 1.4.1: auto-find accuracy fixes. YouTube auto-find now uses your own channel ID first, so a suggested channel on the page can no longer be picked by mistake. Facebook auto-find adds at most 15 public Reels and shows each Reel's real title after refresh. Newly found posts now appear newest-first, and editing a post's link stops the old link from being auto-added again.",
   "features": [
-    "\u2728 Auto-find my posts: new YouTube videos added automatically",
-    "\ud83d\udcd8 Public Facebook Reels added automatically",
-    "\ud83d\udeab No duplicates, deleted posts stay deleted",
-    "\ud83d\udd04 Auto-added posts refresh their views/likes by themselves"
+    "\ud83c\udfaf Auto-find picks your own YouTube channel, not suggested channels",
+    "\ud83d\udcd8 Facebook auto-find capped at 15 Reels with real titles",
+    "\ud83c\udd95 Newly found posts appear newest-first",
+    "\u270f\ufe0f Edited post links won't be auto-added again"
   ],
-  "versionCode": 13,
-  "versionName": "1.4.0"
+  "versionCode": 14,
+  "versionName": "1.4.1"
 }
