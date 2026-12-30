@@ -10,13 +10,13 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 ### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.5)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
-### Wingman — Suggests what to text next from a conversation screenshot (v1.0.8)
+### Wingman — Suggests what to text next from a conversation screenshot (v1.0.9)
 ## [⬇️ DOWNLOAD Wingman APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk)
 
 ### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.1)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
-### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.0.9)
+### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.0)
 ## [⬇️ DOWNLOAD CleanSweep APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk)
 
 ### AdShield — DNS ad-blocking for the phone (v1.0.9)
@@ -65,9 +65,9 @@ Every app checks for updates on launch. When a new version is available, the app
 | Folder | App | Version | Purpose | Download |
 |---|---|---|---|---|
 | [`grab/`](grab/) | ClipGrab | 1.1.5 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
-| [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.8 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
+| [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.9 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
 | [`lyrics/`](lyrics/) | LyricPlay | 1.5.1 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
-| [`clear/`](clear/) | CleanSweep | 1.0.9 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
+| [`clear/`](clear/) | CleanSweep | 1.1.0 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
 | [`clearfeed/`](clearfeed/) | AdShield | 1.0.9 | DNS ad-blocking for the phone | [clearfeed-phone.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk) |
 | [`link/`](link/) | MirrorLink | 1.0.7 | Consent-based phone-to-phone screen view/control on same WiFi | [neshious-link.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk) |
 | [`vault/`](vault/) | SafeBackup | 1.1.1 | Phone file backup to Drive/Downloads, optional encryption | [neshious-vault.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk) |
