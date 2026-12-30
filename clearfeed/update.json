@@ -1,13 +1,15 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
+  "versionCode": 10,
+  "versionName": "1.0.9",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk",
-  "changelog": "AdShield 1.0.8: fits your phone better — layout adapts to screen size, density, rotation, foldables and tablets. The VPN permission is now explained before Android asks (local DNS filtering only, no account, declining changes nothing). If your connection drops, apps now fail fast instead of hanging on lookups. Removed an unused permission. Same free DNS ad/tracker blocking, settings and blocked count kept.",
+  "changelog": "AdShield 1.0.9: more reliable protection. If the main ad-filtering DNS server cannot be reached, AdShield now automatically tries its backup server instead of lookups failing while protection is on. Quickly turning protection off and on can no longer mix up the old and new sessions. The update prompt now still appears if you rotate the phone while it is checking, and a slow or choppy download can no longer make a good update look broken. Same free DNS ad/tracker blocking, settings and blocked count kept.",
   "features": [
-    "Layout adapts to your screen: phone, tablet, foldable, landscape and split-screen",
-    "VPN permission explained first — local only, no account, decline anytime",
-    "Offline fix: apps fail fast instead of hanging when the connection drops",
-    "Removed an unused permission; update-install permission explained first",
+    "Backup DNS server: if the main ad-filtering server is unreachable, the backup answers so your connection keeps working",
+    "Stray or mismatched DNS replies are ignored while waiting for the real answer",
+    "Quick off/on toggle fix: old session can no longer interfere with the new one",
+    "Update prompt survives rotating the phone during the check",
+    "Update download no longer rejected when it arrives in tiny pieces",
+    "Large DNS answers are no longer dropped on some networks",
     "Same protection: DNS ad/tracker blocking, free forever, no account"
   ]
 }
