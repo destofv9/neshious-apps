@@ -1,1 +1,12 @@
-{"apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk", "changelog": "NovaStore 1.2.3: tapping Open on a disabled app now says the app is disabled and to enable it in Settings > Apps, instead of wrongly saying it is not installed. The top banner now honestly shows Checking while it checks, and Couldn't check when there is no connection, instead of claiming checking is done before it finishes. App sizes on the cards are refreshed to match the latest Social Stats, SafeBackup and CleanSweep downloads.", "features": ["🚫 Disabled apps now say so clearly instead of 'not installed'", "🔄 Banner shows Checking, then done — and says so if it couldn't check", "📦 Fresh app sizes for Social Stats, SafeBackup and CleanSweep", "⭐ Your own on-device ratings, icons/images and APK sizes on every card", "⬆️ Install and update inside NovaStore, with Update all"], "versionCode": 8, "versionName": "1.2.3"}
+{
+  "versionCode": 9,
+  "versionName": "1.2.4",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk",
+  "changelog": "NovaStore 1.2.4: FetchFlow joins the store — install and update it inside NovaStore like your other apps, with its real icon and size. CleanSweep and AdShield card sizes are refreshed to their latest downloads too.",
+  "features": [
+    "🌊 New: FetchFlow is now in NovaStore — install/update it here",
+    "📦 Fresh app sizes for CleanSweep, AdShield and FetchFlow",
+    "⭐ Your own on-device ratings, icons and APK sizes on every card",
+    "⬆️ Install and update inside NovaStore, with Update all"
+  ]
+}
