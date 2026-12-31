@@ -1,11 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.2",
+  "versionCode": 10,
+  "versionName": "1.1.3",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk",
-  "changelog": "SafeBackup 1.1.2: fixed the update prompt sometimes never appearing again after Android closed the app in the background — tapping Later now only postpones until the next launch, as intended, instead of possibly silencing update checks until the phone restarts the app fully. Backups, settings and restore checks from 1.1.1 are unchanged.",
+  "changelog": "SafeBackup 1.1.3: clearer, safer backups. Big files skipped by the guard are now named before and after backup instead of silently missing. Incremental backups warn that the full backup plus every incremental must be kept (and old-backup cleanup will not delete that full base). Restore refuses oversized tampered entries before they can fill your storage, Share is labelled honestly, and update prompts can no longer get stuck or auto-start stale.",
   "features": [
-    "🛠️ Fixed: update prompt can no longer get stuck off",
-    "⏰ Later postpones to next launch only, as intended",
-    "🛡️ Backup integrity and restore checks unchanged"
+    "⚠️ Big skipped files are named — never silently missing",
+    "🔗 Incremental chain warning + full base protected from cleanup",
+    "🛡️ Restore blocks oversized tampered entries early",
+    "↗️ Honest Share label — local copy is mentioned",
+    "🚀 Update prompt unstuck, no stale auto-download"
   ]
 }
