@@ -1,1 +1,13 @@
-{"apkUrl":"https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk","changelog":"FetchFlow 1.1.0 — use it in Chrome/Brave: a floating green download button now appears over Chrome, Brave, Firefox and other browsers. Tap it on any page and FetchFlow opens that exact page and lists what it publicly serves, with quality choices. Setup in Downloads, Use in Chrome/Brave: 1) Allow display over other apps, 2) Enable FetchFlow Accessibility (reads only the browser address bar, never page text, passwords or messages; latest page address stays on your phone). Drag the button to move it, long-press to hide. Show only in browsers or everywhere, Quick Settings tile, Current page notification action, optional default-browser button. Button returns after restart. Same honest limit: no paywall/DRM/login bypass — public content only. Free, no ads, no account, updates itself from GitHub inside the app.","features":["Floating ⬇ button over Chrome, Brave, Firefox and other browsers","Tap it on any page — FetchFlow opens that page and lists downloads with quality choices","Drag to move, edge-snapping, long-press to hide or turn off","Accessibility reads only the address bar — no page text, passwords or messages","Show only in browsers/social apps or everywhere, returns after restart","Quick Settings tile + Current page notification action","Optional make FetchFlow your default browser","No paywall/DRM/login bypass — public content only, said plainly"],"versionCode":3,"versionName":"1.1.0"}
+{
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk",
+  "changelog": "FetchFlow 1.1.1: reliability fixes. A download cut off part-way is no longer saved as a broken 'Done' file — Retry resumes it. Resuming a finished partial no longer gets stuck, Stop really pauses downloads, the floating button hides over other apps and never opens a stale page, live/byte-range/separate-audio streams are refused honestly instead of saving broken or silent video, and the update prompt returns on your next launch.",
+  "features": [
+    "🛠️ Fixed: cut-off downloads resume instead of saving broken files",
+    "⏹️ Stop now really pauses downloads",
+    "⬇ Floating button hides over other apps, no stale page",
+    "📡 Live or silent-video streams are refused with a clear reason",
+    "🚀 Update prompt returns next launch, as promised"
+  ]
+}
