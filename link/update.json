@@ -1,13 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk",
-  "changelog": "MirrorLink 1.0.7: view-only now really is view-only — listing or opening apps on the sharing phone needs Remote control enabled there, same as taps. Same-WiFi is enforced on both phones: only private LAN/hotspot addresses can connect, so the PIN is never sent to a public address over the internet. Update reminders now come back when you reopen the app after tapping Later, and a reminder held back during a sharing session appears after it ends. A half-finished update-permission step is forgotten after a while instead of downloading later unprompted.",
+  "changelog": "MirrorLink 1.0.8: stronger PIN protection. Wrong PIN guesses are now counted across the whole network, so rotating addresses cannot bypass the lockout — after 20 wrong guesses PIN entry pauses for a few minutes while an already-connected viewer keeps working. Viewer actions also can no longer land on the wrong phone after disconnecting and reconnecting.",
   "features": [
-    "View-only fixed: opening apps needs Remote control ON, like taps",
-    "Same-WiFi enforced: public/internet addresses refused on both phones",
-    "Update reminder returns on reopen after Later, and after a session ends",
-    "Stale update-permission step forgotten — no surprise downloads",
-    "Sharing stays consent-based, PIN-protected and same-WiFi only"
+    "🔐 PIN guessing lockout now covers the whole network",
+    "👀 Connected viewer keeps working during a PIN pause",
+    "📱 Taps/apps can no longer land on the wrong phone"
   ]
 }
