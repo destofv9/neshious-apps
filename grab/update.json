@@ -1,14 +1,1 @@
-{
-  "versionCode": 8,
-  "versionName": "1.1.6",
-  "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk",
-  "changelog": "ClipGrab 1.1.6 bug-fix update: grabbing and downloading no longer block each other, the download progress text is readable in dark dialogs, expired links that return a web page are no longer saved as broken videos, your pasted link survives dark-mode/font-size changes, leftover temp files are cleaned on launch, and a failed save on Android 8/9 no longer leaves a truncated file in your gallery.",
-  "features": [
-    "⚡ Grab a new link while a download is running — they no longer queue behind each other",
-    "🔢 Download progress text is now readable in the dark dialog",
-    "🚫 Expired links returning a web page are rejected instead of saved as a broken video",
-    "🔗 Your pasted link stays when you toggle dark mode or font size",
-    "🧹 Leftover temp files from a force-stop are cleaned on launch",
-    "🐛 Android 8/9: a failed save no longer leaves a truncated file in Movies/Music"
-  ]
-}
+{"apkUrl":"https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk","changelog":"ClipGrab 1.1.7: new downloads now save to the Movies/ClipGrab folder (audio to Music/ClipGrab), matching the app name. Downloads from older versions stay in their old folder — nothing is moved or deleted, and they still open and share from History.","features":["📁 New downloads save to Movies/ClipGrab (audio: Music/ClipGrab)","🗂️ Old downloads stay where they are — nothing moved or deleted","▶️ History open/share still works for downloads from older versions"],"versionCode":9,"versionName":"1.1.7"}
