@@ -1,12 +1,10 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk",
-  "changelog": "Social Stats 1.4.1: auto-find accuracy fixes. YouTube auto-find now uses your own channel ID first, so a suggested channel on the page can no longer be picked by mistake. Facebook auto-find adds at most 15 public Reels and shows each Reel's real title after refresh. Newly found posts now appear newest-first, and editing a post's link stops the old link from being auto-added again.",
+  "changelog": "Social Stats 1.4.2: YouTube channel subscriber refresh fix. On channel pages with several videos, the subscriber count sits after the video rows in the page data and was being cut off before parsing, so refresh could miss your subscriber number. It is now kept and parsed correctly, together with the video count.",
   "features": [
-    "\ud83c\udfaf Auto-find picks your own YouTube channel, not suggested channels",
-    "\ud83d\udcd8 Facebook auto-find capped at 15 Reels with real titles",
-    "\ud83c\udd95 Newly found posts appear newest-first",
-    "\u270f\ufe0f Edited post links won't be auto-added again"
+    "👥 YouTube subscriber refresh works again on channels with several videos",
+    "🎬 Channel video count read together with subscribers"
   ],
-  "versionCode": 14,
-  "versionName": "1.4.1"
+  "versionCode": 15,
+  "versionName": "1.4.2"
 }
