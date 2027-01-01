@@ -2,7 +2,7 @@
 
 > **Want an app? Tap its big DOWNLOAD button below.** Each button downloads that app's APK file directly. Android 8+ required. Free and ad-free, by Neshious (destofv9).
 
-### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.6)
+### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.7)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
 ### Wingman — Suggests what to text next from a conversation screenshot (v1.0.9)

@@ -7,7 +7,7 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 > **Want an app? Tap its big DOWNLOAD button below.** Each button downloads that app's APK file directly. Android 8+ required. Free and ad-free.
 > Prefer a downloads-only page? See [`DOWNLOAD.md`](DOWNLOAD.md).
 
-### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.6)
+### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.7)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
 ### Wingman — Suggests what to text next from a conversation screenshot (v1.0.9)
@@ -67,7 +67,7 @@ Every app checks for updates on launch. When a new version is available, the app
 
 | Folder | App | Version | Purpose | Download |
 |---|---|---|---|---|
-| [`grab/`](grab/) | ClipGrab | 1.1.6 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
+| [`grab/`](grab/) | ClipGrab | 1.1.7 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
 | [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.9 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
 | [`lyrics/`](lyrics/) | LyricPlay | 1.5.3 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
 | [`fetchflow/`](fetchflow/) | FetchFlow | 1.1.1 | Browser download manager | [fetchflow.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk) |
