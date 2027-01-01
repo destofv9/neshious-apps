@@ -1,13 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "1.5.2",
+  "versionCode": 18,
+  "versionName": "1.5.3",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk",
-  "changelog": "Bug-fix update: updates can no longer get stuck, Free search stays in its tab, and a slow song lookup can't interrupt what you chose to play.",
+  "changelog": "LyricPlay 1.5.3 bug-fix update: reordering the queue no longer loses the playing song, downloads with emoji/long titles no longer wedge the download queue, double-tapping download no longer queues the same song twice, lyrics from a different song are no longer cached as yours, stopping from the notification really stops, and a stream failure no longer shows an error while its retry is still working. Online Play stays on every song.",
   "features": [
-    "🐛 Fixed: pressing Back on the install-permission explanation no longer blocks all future updates until restart — it now just postpones, like Later",
-    "🐛 Fixed: typing in Free search then switching tabs no longer jumps you back to Free or leaves the new tab loading forever",
-    "🐛 Fixed: tapping Play on a song that needs a slow audio lookup, then playing something else, no longer lets the first song start over your choice seconds later",
-    "🐛 Fixed: a download link that redirects in a loop now fails cleanly instead of saving a broken file",
-    "🎛️ Online Play, karaoke sync, downloads and My Music stay as they are"
+    "🎵 Moving songs in the queue keeps the playing song playing",
+    "⬇️ Emoji/long-title downloads finish properly instead of blocking later downloads",
+    "🚫 Double-tap no longer downloads the same song twice",
+    "📝 Wrong-song lyrics are never saved as your song's lyrics",
+    "⏹️ Notification Stop really stops playback",
+    "▶️ Online Play on every song, as always"
   ]
 }
