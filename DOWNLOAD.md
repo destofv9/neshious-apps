@@ -2,13 +2,13 @@
 
 > **Want an app? Tap its big DOWNLOAD button below.** Each button downloads that app's APK file directly. Android 8+ required. Free and ad-free, by Neshious (destofv9).
 
-### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.5)
+### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.6)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
 ### Wingman — Suggests what to text next from a conversation screenshot (v1.0.9)
 ## [⬇️ DOWNLOAD Wingman APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk)
 
-### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.2)
+### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.3)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
 ### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.0)
@@ -26,7 +26,7 @@
 ### Daily Ledger — Calculator, unit converter, notes and saved apps (v1.1.1)
 ## [⬇️ DOWNLOAD Daily Ledger APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk)
 
-### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.4.1)
+### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.4.2)
 ## [⬇️ DOWNLOAD Social Stats APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk)
 
 ### AniPulse — Watch anime streams in-app (v1.4.2)

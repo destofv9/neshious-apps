@@ -7,13 +7,13 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 > **Want an app? Tap its big DOWNLOAD button below.** Each button downloads that app's APK file directly. Android 8+ required. Free and ad-free.
 > Prefer a downloads-only page? See [`DOWNLOAD.md`](DOWNLOAD.md).
 
-### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.5)
+### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.6)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
 ### Wingman — Suggests what to text next from a conversation screenshot (v1.0.9)
 ## [⬇️ DOWNLOAD Wingman APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk)
 
-### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.2)
+### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.3)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
 ### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.0)
@@ -31,7 +31,7 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 ### Daily Ledger — Calculator, unit converter, notes and saved apps (v1.1.1)
 ## [⬇️ DOWNLOAD Daily Ledger APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk)
 
-### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.4.1)
+### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.4.2)
 ## [⬇️ DOWNLOAD Social Stats APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk)
 
 ### AniPulse — Watch anime streams in-app (v1.4.2)
@@ -67,16 +67,16 @@ Every app checks for updates on launch. When a new version is available, the app
 
 | Folder | App | Version | Purpose | Download |
 |---|---|---|---|---|
-| [`grab/`](grab/) | ClipGrab | 1.1.5 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
+| [`grab/`](grab/) | ClipGrab | 1.1.6 | Download TikTok / Facebook / Instagram / YouTube videos from a link | [neshious-grab.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk) |
 | [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.9 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
-| [`lyrics/`](lyrics/) | LyricPlay | 1.5.2 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
+| [`lyrics/`](lyrics/) | LyricPlay | 1.5.3 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
 | [`fetchflow/`](fetchflow/) | FetchFlow | 1.1.1 | Browser download manager | [fetchflow.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk) |
 | [`clear/`](clear/) | CleanSweep | 1.1.0 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
 | [`clearfeed/`](clearfeed/) | AdShield | 1.0.9 | DNS ad-blocking for the phone | [clearfeed-phone.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk) |
 | [`link/`](link/) | MirrorLink | 1.0.8 | Consent-based phone-to-phone screen view/control on same WiFi | [neshious-link.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk) |
 | [`vault/`](vault/) | SafeBackup | 1.1.3 | Phone file backup to Drive/Downloads, optional encryption | [neshious-vault.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk) |
 | [`daily-ledger/`](daily-ledger/) | Daily Ledger | 1.1.1 | Calculator, unit converter, notes and saved apps | [daily-ledger.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk) |
-| [`stats/`](stats/) | Social Stats | 1.4.1 | Social growth, leaderboard, charts, goals, insights and milestones | [neshious-stats.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk) |
+| [`stats/`](stats/) | Social Stats | 1.4.2 | Social growth, leaderboard, charts, goals, insights and milestones | [neshious-stats.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk) |
 | [`anipulse/`](anipulse/) | AniPulse | 1.4.2 | Watch anime streams in-app | [anipulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/anipulse/anipulse.apk) |
 | [`postpulse/`](postpulse/) | PostPulse | 1.1.2 | Live posting-limit counter and weekly clip budget tracker | [postpulse.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk) |
 | [`appvault/`](appvault/) | NovaStore | 1.2.4 | Your personal app store — all 12 apps, update badges, install/update inside the app | [appvault.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk) |
