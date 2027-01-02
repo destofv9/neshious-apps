@@ -11,7 +11,7 @@
 ### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.3)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
-### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.1)
+### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.2)
 ## [⬇️ DOWNLOAD CleanSweep APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk)
 
 ### AdShield — DNS ad-blocking for the phone (v1.0.10)

@@ -16,7 +16,7 @@ Free, ad-free Android APKs, bot plugins, and PC scripts by Neshious (destofv9). 
 ### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.3)
 ## [⬇️ DOWNLOAD LyricPlay APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk)
 
-### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.1)
+### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.2)
 ## [⬇️ DOWNLOAD CleanSweep APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk)
 
 ### AdShield — DNS ad-blocking for the phone (v1.0.10)
@@ -71,7 +71,7 @@ Every app checks for updates on launch. When a new version is available, the app
 | [`reply-wingman/`](reply-wingman/) | Wingman | 1.0.10 | Suggests what to text next from a conversation screenshot | [reply-wingman.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk) |
 | [`lyrics/`](lyrics/) | LyricPlay | 1.5.3 | Search songs, full + karaoke-synced lyrics, preview clips, charts | [neshious-lyrics.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/lyrics/neshious-lyrics.apk) |
 | [`fetchflow/`](fetchflow/) | FetchFlow | 1.1.1 | Browser download manager | [fetchflow.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk) |
-| [`clear/`](clear/) | CleanSweep | 1.1.1 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
+| [`clear/`](clear/) | CleanSweep | 1.1.2 | Storage cleaner: cache shortcuts, junk scanner | [neshious-clear.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk) |
 | [`clearfeed/`](clearfeed/) | AdShield | 1.0.9 | DNS ad-blocking for the phone | [clearfeed-phone.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk) |
 | [`link/`](link/) | MirrorLink | 1.0.8 | Consent-based phone-to-phone screen view/control on same WiFi | [neshious-link.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/link/neshious-link.apk) |
 | [`vault/`](vault/) | SafeBackup | 1.1.3 | Phone file backup to Drive/Downloads, optional encryption | [neshious-vault.apk](https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk) |
