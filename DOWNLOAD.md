@@ -5,7 +5,7 @@
 ### ClipGrab — Download TikTok / Facebook / Instagram / YouTube videos from a link (v1.1.7)
 ## [⬇️ DOWNLOAD ClipGrab APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/grab/neshious-grab.apk)
 
-### Wingman — Suggests what to text next from a conversation screenshot (v1.0.9)
+### Wingman — Suggests what to text next from a conversation screenshot (v1.0.10)
 ## [⬇️ DOWNLOAD Wingman APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk)
 
 ### LyricPlay — Search songs, full + karaoke-synced lyrics, preview clips, charts (v1.5.3)
@@ -14,7 +14,7 @@
 ### CleanSweep — Storage cleaner: cache shortcuts, junk scanner (v1.1.0)
 ## [⬇️ DOWNLOAD CleanSweep APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clear/neshious-clear.apk)
 
-### AdShield — DNS ad-blocking for the phone (v1.0.9)
+### AdShield — DNS ad-blocking for the phone (v1.0.10)
 ## [⬇️ DOWNLOAD AdShield APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/clearfeed/clearfeed-phone.apk)
 
 ### MirrorLink — Consent-based phone-to-phone screen view/control on same WiFi (v1.0.8)
@@ -23,22 +23,22 @@
 ### SafeBackup — Phone file backup to Drive/Downloads, optional encryption (v1.1.3)
 ## [⬇️ DOWNLOAD SafeBackup APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/vault/neshious-vault.apk)
 
-### Daily Ledger — Calculator, unit converter, notes and saved apps (v1.1.1)
+### Daily Ledger — Calculator, unit converter, notes and saved apps (v1.1.2)
 ## [⬇️ DOWNLOAD Daily Ledger APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk)
 
-### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.4.2)
+### Social Stats — Social growth, leaderboard, charts, goals, insights and milestones (v1.4.3)
 ## [⬇️ DOWNLOAD Social Stats APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk)
 
-### AniPulse — Watch anime streams in-app (v1.4.2)
+### AniPulse — Watch anime streams in-app (v1.4.3)
 ## [⬇️ DOWNLOAD AniPulse APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/anipulse/anipulse.apk)
 
 ### PostPulse — Live posting-limit counter and weekly clip budget tracker (v1.1.2)
 ## [⬇️ DOWNLOAD PostPulse APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/postpulse/postpulse.apk)
 
-### FetchFlow — Browser download manager (v1.1.1)
+### FetchFlow — Browser download manager (v1.1.2)
 ## [⬇️ DOWNLOAD FetchFlow APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/fetchflow/fetchflow.apk)
 
-### NovaStore — Your personal app store — all 12 apps, update badges, install/update inside the app (v1.2.4)
+### NovaStore — Your personal app store — all 12 apps, update badges, install/update inside the app (v1.2.5)
 ## [⬇️ DOWNLOAD NovaStore APK](https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk)
 
 ## Install
