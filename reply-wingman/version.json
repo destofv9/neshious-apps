@@ -1,15 +1,14 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "changelog": "Wingman 1.0.9: fixed the update prompt sometimes never appearing again after Android closed the app in the background, so update checks work on every launch again. Reading a screenshot now times out with a clear message instead of hanging on a slow connection, an older screenshot can no longer overwrite a newer one's status, tapping a history item keeps it as your draft, and Wingman warns you if storage is full instead of silently not saving. Your text also stays out of Android cloud backup, matching the on-phone-only promise. Replies, saved items and draft are kept.",
+  "changelog": "Wingman 1.0.10: reading a screenshot no longer overwrites text you typed or pasted while it was reading — your text is kept and Wingman tells you. If you paste only your own last message and choose 'Me (they haven't replied)', Wingman now suggests a light follow-up and shows the don't-double-text warning, instead of writing replies to your own message.",
   "features": [
-    "🛠️ Fixed: update prompt can no longer get stuck off",
-    "📸 Screenshot reading times out clearly on slow connections",
-    "💬 History tap keeps your draft; storage-full warns you",
-    "🔒 Your text stays out of cloud backup",
+    "📸 Screenshot reading keeps text you typed meanwhile",
+    "💬 Your own last message gets follow-ups, not replies to yourself",
+    "⚠️ Don't-double-text warning shows when it should",
     "🔑 No account, no login, no password"
   ],
   "url": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/reply-wingman/reply-wingman.apk",
-  "version": "1.0.9",
-  "versionCode": 10,
-  "versionName": "1.0.9"
+  "version": "1.0.10",
+  "versionCode": 11,
+  "versionName": "1.0.10"
 }
