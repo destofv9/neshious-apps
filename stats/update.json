@@ -1,10 +1,12 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/stats/neshious-stats.apk",
-  "changelog": "Social Stats 1.4.2: YouTube channel subscriber refresh fix. On channel pages with several videos, the subscriber count sits after the video rows in the page data and was being cut off before parsing, so refresh could miss your subscriber number. It is now kept and parsed correctly, together with the video count.",
+  "changelog": "Social Stats 1.4.3: re-adding a link you already track no longer wipes its views, likes and comments to zero — blank boxes keep the saved numbers. The same Facebook or Instagram post pasted in a different link form is now recognised as the same post instead of counting twice, and editing a post onto a link that is already tracked is stopped with a clear message. Growth since last snapshot now compares against your previous refresh, not seconds ago in the same Refresh all. Plain text that is not a link is no longer saved as a post, and deleted posts stay deleted even if storage fills up while saving.",
   "features": [
-    "👥 YouTube subscriber refresh works again on channels with several videos",
-    "🎬 Channel video count read together with subscribers"
+    "🛡️ Re-adding a tracked link keeps its numbers — no more wipe to zero",
+    "🔗 Same post in another link form is not counted twice",
+    "📈 Growth compares against your previous refresh",
+    "🚫 Text that is not a link is not saved as a post"
   ],
-  "versionCode": 15,
-  "versionName": "1.4.2"
+  "versionCode": 16,
+  "versionName": "1.4.3"
 }
