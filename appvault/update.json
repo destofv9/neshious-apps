@@ -1,12 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.4",
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/appvault/appvault.apk",
-  "changelog": "NovaStore 1.2.4: FetchFlow joins the store — install and update it inside NovaStore like your other apps, with its real icon and size. CleanSweep and AdShield card sizes are refreshed to their latest downloads too.",
+  "changelog": "NovaStore 1.2.5: the MirrorLink card now shows its correct current download size. All 12 apps stay in the catalog with real icons and sizes, installed-vs-latest badges, your own on-device ratings, and install/update inside NovaStore with Update all.",
   "features": [
-    "🌊 New: FetchFlow is now in NovaStore — install/update it here",
-    "📦 Fresh app sizes for CleanSweep, AdShield and FetchFlow",
-    "⭐ Your own on-device ratings, icons and APK sizes on every card",
+    "📦 MirrorLink card size corrected",
+    "⭐ Your own on-device ratings, icons and sizes on every card",
     "⬆️ Install and update inside NovaStore, with Update all"
-  ]
+  ],
+  "versionCode": 10,
+  "versionName": "1.2.5"
 }
