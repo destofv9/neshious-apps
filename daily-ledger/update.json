@@ -1,12 +1,11 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/destofv9/neshious-apps/main/daily-ledger/daily-ledger.apk",
-  "changelog": "Daily Ledger 1.1.1: calculator, converter and notes fixes. The update prompt can no longer get stuck off after Android closes the app in the background. Restoring a backup now tells you honestly if storage is full instead of claiming success, and restored entries show their current status straight away. Calculator now understands expressions like (2+3)4. No account or sign-in is needed.",
+  "changelog": "Daily Ledger 1.1.2: the calculator no longer shows Error for numbers starting with zero, like 07 or 00.5 — they work as normal numbers. If storage is full, a saved/favourite change that could not be saved now rolls back on screen instead of pretending it stuck, restoring a backup asks before replacing favourites too, and changing the disguise says clearly if the choice could not be saved.",
   "features": [
-    "🛠️ Fixed: update prompt can no longer get stuck off",
-    "📥 Restore tells you honestly if storage is full",
-    "🧮 Calculator understands (2+3)4-style expressions",
-    "📝 Notes, converter and ledger kept as they were"
+    "🧮 Calculator accepts 07 and 00.5 — no more Error",
+    "↩️ Unsaved changes roll back honestly when storage is full",
+    "📥 Restore asks before replacing favourites too"
   ],
-  "versionCode": 11,
-  "versionName": "1.1.1"
+  "versionCode": 12,
+  "versionName": "1.1.2"
 }
